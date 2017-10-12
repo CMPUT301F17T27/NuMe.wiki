@@ -55,10 +55,10 @@
 
 6. EditEvent
 <br>Actors: User
-<br>Goal: Editing an Event
+<br>Goal: Editing selected Event
 <br>Trigger: Opening an Event
 <br>Precondition: There is an existing Event
-<br>Postcondition: Commits changes to Event
+<br>Post-condition: Commits changes to Event
 <br>Basic Flow:
 <br>* User Opens an Event
 <br>* System displays Event info
@@ -74,18 +74,17 @@
 
 7. DeleteEvent
 <br>Actors: User
-<br>Goal: Add an Event
-<br>Trigger: 
-<br>Precondition:
-<br>Postcondition:
+<br>Goal: Deletes selected Event
+<br>Trigger: Opens Event
+<br>Precondition: There is an existing Event
+<br>Post-condition: The selected Event is deleted
 <br>Basic Flow:
-<br>*
-<br>*
+<br>* User Opens an Event
+<br>* User Selects Deletion Option
+<br>* Record is Deleted
 <br>Exceptions:
 <br>*
-<br>*
 <br>Qualities: 
-<br>*
 <br>*
 
 8. ViewEvent
