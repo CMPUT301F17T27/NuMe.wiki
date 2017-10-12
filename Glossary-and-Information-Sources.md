@@ -13,8 +13,10 @@ A followee is someone's follower. A person acquires a followee because it motiva
 
 # Information Sources
 Information about reinforcement:
+
 The article is directed towards children, but the principles can be generalized to anyone. The NuMe habit tracker uses these psychological principles as its main driving force.
 http://help.bcotb.com/blog/the-difference-between-positivenegative-reinforcement-and-positivenegative-punishment/
+
 
 Competitors:
 
@@ -23,6 +25,7 @@ http://www.habitbull.com/
 
 Habitica - An app where you level up your personal attributes using habit tracking. (Makes it like a game)
 https://habitica.com/static/home
+
 
 
 License Used:
