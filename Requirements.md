@@ -86,9 +86,61 @@
 <br>*
 
 8. ViewEvent
-9. AddProfile
+<br>Actors: User
+<br>Goal: View an existing event
+<br>Trigger: Opens Habit
+<br>Precondition: There's an existing event.
+<br>Post-condition: The user has viewed the event
+<br>Qualities:
+<br>*ALL available details of the habit can be seen
+
+9. EditProfile
+<br>Actors: User
+<br>Goal: Edit your profile
+<br>Trigger: Sees profile
+<br>Precondition: You have a NuMe account
+<br>Post-condition: The user is satisfied with their profile
+<br>Qualities:
+<br>*Be uniquely identifiable
+
 10. ViewHabitHistory
-11. ViewFollowersHabits
+<br>Actors: User
+<br>Goal: Get a rundown of your past habits
+<br>Trigger: Opens profile
+<br>Precondition:(none, can view with no habits)
+<br>Qualities:
+<br>*Sorted newest first
+<br>*Option to sort by habit type
+<br>*Search for habits whose comment contains a given word
+
+11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)
+<br>Actor: User
+<br>Goal: See the habits of all the people you are following
+<br>Trigger: On their main page/feed
+<br>Precondition: They are following someone and that person has accepted
+<br>Post-condition: They have seen the habits of who they are following
+<br>Qualities:
+<br>*View the habits of who you're following, not just who you've requested to follow
+
 12. FollowUser
+<br>Actor: User
+<br>Goal: Send a follow request to a given user
+<br>Trigger: On the user's profile
+<br>Precondition: They are on the profile page of who they want to follow
+<br>Post-condition: They request appears somewhere for the target user
+<br>Qualities:
+<br>*Not allow requests after 1 has been declined. To prevent spam
+
 13. AcceptFollowee
+<br>Actor: User
+<br>Goal: Accept/Reject a follow request
+<br>Trigger: In the user's notification of the request
+<br>Precondition: There was a request in  the first place
+<br>Post-condition: The request has either been accepted or rejected
+
 14. ViewMap
+<br>Actor: User
+<br>Goal: See the geolocation of your habits and notify nearby followers
+<br>Trigger: On the your own profile
+<br>Precondition: (none, you can still view the map with no habits)
+<br>Post-condition: You have viewed the location of your habits and/or notified nearby followers
