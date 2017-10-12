@@ -140,7 +140,10 @@
 
 14. ViewMap
 <br>Actor: User
-<br>Goal: See the geolocation of your habits and notify nearby followers
+<br>Goal: See the location of your habits and the habits of who you're following
 <br>Trigger: On the your own profile
 <br>Precondition: (none, you can still view the map with no habits)
-<br>Post-condition: You have viewed the location of your habits and/or notified nearby followers
+<br>Post-condition: You have viewed the location of the habits.
+<br>Qualities:
+<br>*See a map of habits from my filtered habit history list
+<br>*Highlight habit events for my followers who are within 5km
