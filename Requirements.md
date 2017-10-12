@@ -9,10 +9,10 @@
 
 
 2. EditHabit
-   participating actor:  user/participant 
-   goal:                 user want to edit the title, reason, date to start, and schedules
-   trigger:              user click the edit button to enable the editText file
-   precondition:         user knows what habit to edit and what want to edit
+   participating actor:  user/participant <br>
+   goal:                 user want to edit the title, reason, date to start, and schedules<br>
+   trigger:              user click the edit button to enable the editText file<br>
+   precondition:         user knows what habit to edit and what want to edit<br>
    postcondition:        after on success, the data of the habit on elasticsearch will be updated
    <br>
 
