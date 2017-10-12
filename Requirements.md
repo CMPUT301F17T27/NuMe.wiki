@@ -52,16 +52,23 @@
 <br>* Comment no longer than 20 characters
 <br>* Photo can not exceed 65536 bytes
 <br>
+
 6. EditEvent
 <br>Actors: User
-<br>Goal: Add an Event
-<br>Trigger: 
-<br>Precondition:
-<br>Postcondition:
+<br>Goal: Editing an Event
+<br>Trigger: Opening an Event
+<br>Precondition: There is an existing Event
+<br>Postcondition: Commits changes to Event
 <br>Basic Flow:
+<br>*
+<br>*
 <br>Exceptions:
+<br>*
+<br>*
 <br>Qualities: 
-<br>
+<br>*
+<br>*
+
 7. DeleteEvent
 <br>Actors: User
 <br>Goal: Add an Event
