@@ -34,8 +34,7 @@
    postcondition:        the activity change to detailed mode with correct selection <br>
 
 
-
-<br>5. AddEvent
+5. AddEvent
 <br>Actors: User
 <br>Goal: Adds an Event
 <br>Trigger: Completing a Planned Habit
@@ -46,13 +45,12 @@
 * Habit is marked as complete
 * User has option to add comments and photo
 * Save Habit
-
 <br>Exceptions:
 <br>Qualities: 
 * Comment no longer than 20 characters
 * Photo can not exceed 65536 bytes
 <br>
-<br>6. EditEvent
+6. EditEvent
 <br>Actors: User
 <br>Goal: Add an Event
 <br>Trigger: 
@@ -62,8 +60,7 @@
 <br>Exceptions:
 <br>Qualities: 
 <br>
-
-<br>7. DeleteEvent
+7. DeleteEvent
 <br>Actors: User
 <br>Goal: Add an Event
 <br>Trigger: 
