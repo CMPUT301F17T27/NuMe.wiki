@@ -51,7 +51,6 @@
 <br>Qualities: 
 <br>* Comment no longer than 20 characters
 <br>* Photo can not exceed 65536 bytes
-<br>
 
 6. EditEvent
 <br>Actors: User
@@ -70,7 +69,6 @@
 <br>Qualities: 
 <br>* Comment no longer than 20 characters
 <br>* Photo can not exceed 65536 bytes
-<br>
 
 7. DeleteEvent
 <br>Actors: User
