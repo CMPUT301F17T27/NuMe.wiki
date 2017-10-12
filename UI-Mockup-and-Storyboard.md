@@ -28,6 +28,12 @@ This is the View Statuses page, where you can view the statuses of your Followee
 4. This is how long ago that the event was added.
 5. If Geolocation is enabled, see where they did this event.
 
+![Followers](https://lh3.googleusercontent.com/VxsrjrtBbU3kavt31dZNO1IAGkUQu8VCTdUQ4-weARlTWpUY4Nk2di3N90pjA5ZvMSC9sQlnKo59hjE_ozBPN2-6lTO8bAwJrU8yMXdAGBzD9NpYxmJCLjbXSv8oR1vQQn_669hVQt-Kcm8GXGYS107Wj9E5WNThyPsTuPMa85eP-36n5HXK3CFTtVMmaOA5X3DORXjy4-p1n-cQS05Ig57wMxg1j7qUIKSdER2v5-TPuWN05sblJb_UXU8HEtlpb-hu4vD2Ym1hrfNWWJjmFLE6fYvQ8cb24m5pYCHbRcUx7PmLmIeqmf0HLS8Ngq2trARSFycBN-dwKzvby9zYbLQi0i9-0bIIyYndFad7Io0CUwnAUsxdLtQbJHM3ZqA6JtzJuQaVHu5zX9LXjkI0SkmOLI4Bb-8XDvH7fvVxUksvgQ1rt-2iyTQQQ4B7xpLwQCslYs9-vy5l4ipR99QyOcrYcV9SgXmj8YN4C4f5r4ufYtN6Wv6NCUlGlJZKExftQAzdaZwXV05S2NRTMpFt_Zm2zWzFoc4ekw4tv8BKTgq46keQOOHfv173IuyXeKs_2B5RyHwVXnfsKrgn6qGx6BkKFPDnTdP-HR_qHbIzQg=w342-h600-no)
+
+This is the View Followers page. This allows you to see who's following you, and to view their profile.
+
+1. This is the list of Followers. It shows their names and profile pictures. If you click on one, you will go to their profile.
+
 # Storyboard
 
 ## Adding an event to a habit
