@@ -36,8 +36,41 @@
 
 
 5. AddEvent
+Actors: User
+Goal: Adds an Event
+Trigger: Completing a Planned Habit
+Precondition: ?
+Post-condition: On completion, creates an Event 
+Basic Flow: 
+User Opens a Habit
+Habit is marked as complete
+User has option to add comments and
+
+
+Exceptions:
+Qualities: 
+Comment no longer than 20 characters
+Photo can not exceed 65536 bytes
 6. EditEvent
+Actors: User
+Goal: Add an Event
+Trigger: 
+Precondition:
+Postcondition:
+Basic Flow:
+Exceptions:
+Qualities: 
+
 7. DeleteEvent
+Actors: User
+Goal: Add an Event
+Trigger: 
+Precondition:
+Postcondition:
+Basic Flow:
+Exceptions:
+Qualities: 
+
 8. ViewEvent
 9. AddProfile
 10. ViewHabitHistory
