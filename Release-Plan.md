@@ -20,9 +20,10 @@ Implementation of Profiles
 * 9. AddProfile
 * QA
 
-~Part 4 Due~
+**Part 4 Due**
 
 Sprint 4: Nov 14 - Nov 28 (~2 week)
+Implementation of Followers
 * 10. ViewHabitHistory
 * 11. ViewFollowersHabits
 * 12. FollowUser
@@ -30,7 +31,8 @@ Sprint 4: Nov 14 - Nov 28 (~2 week)
 * QA
 
 Sprint 5: Nov 29 - Dec 4 (~1 week)
+Implementations of Maps
 * 14. ViewMap
 * QA
 
-~Part 5 Due~
+**Part 5 Due**
