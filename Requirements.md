@@ -42,15 +42,16 @@
 <br>Precondition: ?
 <br>Post-condition: On completion, creates an Event 
 <br>Basic Flow: 
-User Opens a Habit
-Habit is marked as complete
-User has option to add comments and
+1. User Opens a Habit
+2. Habit is marked as complete
+3. User has option to add comments and photo
+4. 
 
 
 <br>Exceptions:
 <br>Qualities: 
-Comment no longer than 20 characters
-Photo can not exceed 65536 bytes
+* Comment no longer than 20 characters
+* Photo can not exceed 65536 bytes
 <br>6. EditEvent
 <br>Actors: User
 <br>Goal: Add an Event
