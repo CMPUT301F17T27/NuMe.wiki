@@ -7,7 +7,16 @@ This is the main menu that opens when you open the app. It shows the list of Hab
 1. This icon takes you to a pop-up menu to go to other pages. It is accessible from every screen.
 2. This is the list of Habits, ordered by how soon you need to add an event to it. If you click on a Habit, it will take you to a screen that will allow you to edit the Habit, delete the Habit, or add an event for the Habit.
 
-![Menu](https://lh3.googleusercontent.com/Y2vMEwL_RcQgiABQB2TGeB-xeCjIlcPGT8P72R3fHx0SbfCgBagfazZm_bHC8RqFsN0BTXXWm90gQK4JT9GioDuzpahBbv-XZEScswKgNe00NNDy1FOJnC36eyVB9IGxHHiPHYCezTXEbX6ss1iadgxpfkvDX6CtH316cM2o7vBdhW4YMheF44cClIOcQ8Ry4HAkHpapL63iKcNF5dX6wOB1z1o8aZc0Zw6Tbs9Ll7t3cgKdGYAL94l5R1s5KhpUI0xw7fOqm7l1LaXGdGy9GZ1w1tGijj4tCDanx16QXzqEU6-XA8IMS5fiQ50mGEqZa-KA9f-wb69PSkal_GuLt6Fd92aprYGVPCN2cQN5upY-C12u2_98GEuhzzKBcbd7iX5ivn-1b-SwPlmVOMESxE7KM7aubmnZn4lJyPXZ170WVZ6xKPtmjWhFh13Vj3Do6Gj01xJRKHDyjEr3fKcnoDd3cv2TwvcI60H1_NtxZIV1FNSPOUbj4L2I5gI3NCb80MpHM01iwNQJmA5VcOYuiEMtHOpHGAe8LMe1XgL1wl8qzmG-bQHet_Ye0e_0AZZB4bhJlhKGpLNyRFaI8enWVYKudp_yoFDgmpXd-ETB4g=w333-h600-no)
+![Menu](https://lh3.googleusercontent.com/Eap8Iik_sgC-zCKALOhFf9tNFRTipDuPFLNrieLvgrGPYgq4DkKl75nmeT2fSf0Qjvs7dc-aJKVxFYuRr4_QhHa2pVEPdbOOr9WdbTGKFreJC_A6zrZc6j-_v6Vv96OMOY_9kC0z2Fdp-AiywpfTKL_1lVv6dxZtYTBOVSZnRBq8i8_frT25ClHpBBSRSS__mUHL82qYiknkC09IPowiGupaM8JRYbUnJQCwA8otaMHSizUZ063Kd6cmU6-ZA-9OYucdve3BzuPsxXuCZZpCj9beVH7Kw0YeQtZ2R0g30xmdy0dBaJ3rJ-8Nw2-vy9J2s7SAZjZZqhH0rjFl44MflBxGZV2i_6aijZT8LG9mHIsSTHL6DSDUfnMTSAe7V_LsjIBaCQ9uf5609IaGL_uVZOo4_HtkWuKCO8KzXmdxiauax3g42rNdx6O1VNTAXhwKLGNxjQg1I10QyPq7EdvrVBQTbSA1VABIHTGJI8CBUskg2s0sglaU8aBiR0F_MJshUoAlizsy8o2LR1gvRbeRlJSeihMKKu_9Ws9tfzAdDFal4ByOMdknB6wUF4-nMFG_8nPEt7bkOV0Ug6hkAB7tVmDX576xQARRRjhtZEr0ug=w333-h600-no)
+
+This is the pop-up menu, accessible from every page of NuMe. When you click the menu icon at the top-right of the screen, this menu opens, allowing you to access the other pages of the app.
+
+1. View Habits is the main page of the app, that lists the habits that the user has.
+2. View Statuses allows you to look at the statuses of people that you follow.
+3. View Followers is a list of everyone that follows you.
+4. View Events lists all of the Events that you put in.
+5. Add Habit allows you to add a new Habit.
+6. Follow Someone allows you to search for someone and follow them.
 
 ![Statuses](https://lh3.googleusercontent.com/FBEFjYTOZPO0dAJEp-n5NBk-5Sum_moI34xXuFiWpj0eKD2pB3JZoRLqS3pmFZg9WcYhyQjcbg6khWO43qOThvf93QBUDPZibZ4tv-sBszs2dQOkdZBRFyojJFZuD5iOqP_bR9eg71pb_vlV_fHAzPHGrkTsP5UUPFqOl_Z_bOSLewV68WyI12g7WTeBj5BvX3-QC67_LL99rxfXAqtPI0vmsJRafkUTIL2fQ3RVzYFuJKfXRkts4BOVg6ogUlHm0BPXhIumnA_qDEUWDwhx9KhYPfmR0QgmG91CclDoNArgl1HlzEEFYZNHyVP9rS9CjEia5_hzXjZ1yR9Av33sfivy2v9osfUjZimBqDrY3eWw_Srlhk5J2xyPxMttGcozrzu3Amz6XKeQTQlp6akGMBrgHWYei4QsCDJ2Nu-EYnKKJOCilrXguT4e_SdbBab3FFfY-El-ORD3RKC-RGaMENpRui89Oc3fkUhQFZOwntw8qAMrFsomgFzAc-PW_PlofKSbRH_92wzZ7PgP0nd64x5lAq2B2KDO2rZyKg0DZBYoecM1MMVFDW1X3icBjAsa0kzEUfES9hcXOMZcvi8B763VuuASMTKH1N3WpdXLbA=w340-h600-no)
 
