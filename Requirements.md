@@ -60,14 +60,17 @@
 <br>Precondition: There is an existing Event
 <br>Postcondition: Commits changes to Event
 <br>Basic Flow:
-<br>*
-<br>*
+<br>* User Opens an Event
+<br>* System displays Event info
+<br>* User may edit the Event Fields
+<br>* User Saves Changes to Event
 <br>Exceptions:
-<br>*
-<br>*
+<br>* Comment is too long, Truncate comment
+<br>* Picture is too large, error when uploading 
 <br>Qualities: 
-<br>*
-<br>*
+<br>* Comment no longer than 20 characters
+<br>* Photo can not exceed 65536 bytes
+<br>
 
 7. DeleteEvent
 <br>Actors: User
@@ -76,9 +79,14 @@
 <br>Precondition:
 <br>Postcondition:
 <br>Basic Flow:
+<br>*
+<br>*
 <br>Exceptions:
+<br>*
+<br>*
 <br>Qualities: 
-<br>
+<br>*
+<br>*
 
 8. ViewEvent
 9. AddProfile
