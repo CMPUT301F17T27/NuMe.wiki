@@ -1,6 +1,9 @@
 # Glossary
-Event:
-A habit event is an instance of a user performing their habit, with optional photographic proof.
+User:
+A person who has downloaded the NuMe app and is planning to use it either to change their own behavior, or get entertainment out of people not keeping up with their habits.
+
+Habit Event:
+A habit event is an instance of a user performing their habit, with optional photographic proof. It's to show that they are keeping up with the habit, and to let the software know not to humiliate them.
 
 Habit:
 A habit is new behavior that a user wants to enforce in their life. The habit will have a set of days attached to it which are when the habit should occur. The habit will be enforced by telling all of their followers when they don't implement their habit.
