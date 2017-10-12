@@ -44,4 +44,6 @@ This is the View Events page. You can view a list of your Events, and you can cl
 
 ## Adding an event to a habit
 
+# License for art used in mockups
+
 All images are taken from openclipart.org and are public domain under the CC0 1.0 Universal licence (https://creativecommons.org/publicdomain/zero/1.0/)
