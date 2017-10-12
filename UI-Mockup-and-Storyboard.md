@@ -34,6 +34,12 @@ This is the View Followers page. This allows you to see who's following you, and
 
 1. This is the list of Followers. It shows their names and profile pictures. If you click on one, you will go to their profile.
 
+![Events](https://photos.app.goo.gl/72eML0FgERgl9vOr2)
+
+This is the View Events page. You can view a list of your Events, and you can click on an Event to view its details
+
+1. This is how an event is displayed. It shows what Habit it is part of, what the event was, a picture, if it was added, when it was added, and where the Event took place, if Geolocation was added. 
+
 # Storyboard
 
 ## Adding an event to a habit
