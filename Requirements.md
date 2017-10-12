@@ -1,8 +1,41 @@
 # Use Cases
 1. AddHabit
+   participating actor:  user/participant
+   goal:                 user add new habit with brief title, reason, date to start, schedules
+   trigger:              user click the add habit button (on the side bar)
+   precondition:         user knows the habit’s title, reason, date to start and schedules (to practice the habit)
+   postcondition:        on success, user’s input will be stored in elasticsearch database
+
+
+
 2. EditHabit
+   participating actor:  user/participant 
+   goal:                 user want to edit the title, reason, date to start, and schedules
+   trigger:              user click the edit button to enable the editText file
+   precondition:         user knows what habit to edit and what want to edit
+   postcondition:        after on success, the data of the habit on elasticsearch will be updated
+
+
+
 3. DeleteHabit
+   participating actor:  user/participant 
+   goal:                 user want to delete the record of habit
+   trigger:              user click the delete button (after entering the ViewHabit mode)
+   precondition:         user knows what habit want to delete
+   postcondition:        after successfully delete, the record of the habit will be removed in elasticsearch
+
+
+
 4. ViewHabit
+   participating actor:  user/participant 
+   goal:                 user want to view what habit need to be done today, and the habit with detailed 
+                         information
+   trigger:              landing page; user click the single habit (on list)
+   precondition:         user will see the today’s habit as landing page 
+   postcondition:        the activity change to detailed mode with correct selection
+
+
+
 5. AddEvent
 6. EditEvent
 7. DeleteEvent
