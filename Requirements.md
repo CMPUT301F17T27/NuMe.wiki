@@ -14,7 +14,7 @@
    trigger:              user click the edit button to enable the editText file
    precondition:         user knows what habit to edit and what want to edit
    postcondition:        after on success, the data of the habit on elasticsearch will be updated
-
+   <br>
 
 
 3. DeleteHabit
