@@ -41,10 +41,10 @@
 <br>Precondition: There is an existing Habit 
 <br>Post-condition: On completion, creates an Event 
 <br>Basic Flow: 
-* User Opens a Habit
-* Habit is marked as complete
-* User has option to add comments and photo
-* Save Habit
+<br>* User Opens a Habit
+<br>* Habit is marked as complete
+<br>* User has option to add comments and photo
+<br>* Save Habit
 <br>Exceptions:
 <br>Qualities: 
 * Comment no longer than 20 characters
