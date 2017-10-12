@@ -39,14 +39,13 @@
 <br>Actors: User
 <br>Goal: Adds an Event
 <br>Trigger: Completing a Planned Habit
-<br>Precondition: ?
+<br>Precondition: There is an existing Habit 
 <br>Post-condition: On completion, creates an Event 
 <br>Basic Flow: 
-User Opens a Habit
-Habit is marked as complete
-User has option to add comments and photo
- 
-
+* User Opens a Habit
+* Habit is marked as complete
+* User has option to add comments and photo
+* Save Habit
 
 <br>Exceptions:
 <br>Qualities: 
@@ -63,6 +62,7 @@ User has option to add comments and photo
 <br>Exceptions:
 <br>Qualities: 
 <br>
+
 <br>7. DeleteEvent
 <br>Actors: User
 <br>Goal: Add an Event
@@ -73,6 +73,7 @@ User has option to add comments and photo
 <br>Exceptions:
 <br>Qualities: 
 <br>
+
 8. ViewEvent
 9. AddProfile
 10. ViewHabitHistory
