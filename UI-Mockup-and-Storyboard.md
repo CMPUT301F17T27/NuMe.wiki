@@ -18,7 +18,15 @@ This is the pop-up menu, accessible from every page of NuMe. When you click the 
 5. Add Habit allows you to add a new Habit.
 6. Follow Someone allows you to search for someone and follow them.
 
-![Statuses](https://lh3.googleusercontent.com/FBEFjYTOZPO0dAJEp-n5NBk-5Sum_moI34xXuFiWpj0eKD2pB3JZoRLqS3pmFZg9WcYhyQjcbg6khWO43qOThvf93QBUDPZibZ4tv-sBszs2dQOkdZBRFyojJFZuD5iOqP_bR9eg71pb_vlV_fHAzPHGrkTsP5UUPFqOl_Z_bOSLewV68WyI12g7WTeBj5BvX3-QC67_LL99rxfXAqtPI0vmsJRafkUTIL2fQ3RVzYFuJKfXRkts4BOVg6ogUlHm0BPXhIumnA_qDEUWDwhx9KhYPfmR0QgmG91CclDoNArgl1HlzEEFYZNHyVP9rS9CjEia5_hzXjZ1yR9Av33sfivy2v9osfUjZimBqDrY3eWw_Srlhk5J2xyPxMttGcozrzu3Amz6XKeQTQlp6akGMBrgHWYei4QsCDJ2Nu-EYnKKJOCilrXguT4e_SdbBab3FFfY-El-ORD3RKC-RGaMENpRui89Oc3fkUhQFZOwntw8qAMrFsomgFzAc-PW_PlofKSbRH_92wzZ7PgP0nd64x5lAq2B2KDO2rZyKg0DZBYoecM1MMVFDW1X3icBjAsa0kzEUfES9hcXOMZcvi8B763VuuASMTKH1N3WpdXLbA=w340-h600-no)
+![Statuses](https://lh3.googleusercontent.com/VpyvAxUPwfCkOE7OtP6K-6Q3KG9sKUg1l7cUacZNNIz3hVL7ykldirxSTgh_lpoz2bZgdkL1pxjQQxUw1ZWEIqLPvmbgWh-gI-QNV_AUZaud8MMyRFkPerMbNpReEbh3a0ZRamGDq4mnMeKg2ZbE0mlFVPyYORaasaykndPWCQ3auZzXy6CjxmNYSzB8hyiG-SHH95u8BmWWiTXzhNFYwUD_J70zGEeGX4CvX202ZiQroA-QR1BD5QT7PkQKXwQNq4qftqGZnhTo1Z4UB_a5uTdhHHELlRjZ1D3t9smZQClojGCs-gZi3qUkCUw6gbxADgAQlkClES9UfnVAZ5i14hbrM2UPQ78y3NG2OT5lB1_p852370Ci173d4ahAHweLaQxRA7DJtFqLMoz2BIzCVQk0voBwc1TRFp8ug4C08W3Ez2g7dFv5Efk-2MX5Wh_mm5_hHdLB_qMW67MUGXvNVPH5HTc_ntaKnDc2FSc7iqnvILq7Gk731lJC6DLlhkTMEW_vbJObx403TEVOdRlaq8J56UVEh4dVxlqfzbj1lAcUDcHFwHaqgz9zEFKuljkvWq_0guo4VoNs1rA6PeSiW9m38yhdGXHHE5wnxkr3Pw=w340-h600-no)
+
+This is the View Statuses page, where you can view the statuses of your Followees from newest to oldest, and see how they are fulfilling their habits.
+
+1. This is the profile picture of the user who's status is being viewed.
+2. This is the status, showing the username and the event that they added. 
+3. This is a picture that a user can add to an event.
+4. This is how long ago that the event was added.
+5. If Geolocation is enabled, see where they did this event.
 
 # Storyboard
 
