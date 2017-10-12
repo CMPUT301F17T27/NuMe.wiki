@@ -1,5 +1,5 @@
 # Use Cases
-1. AddHabit
+1. AddHabit<br>
    participating actor:  user/participant<br>
    goal:                 user add new habit with brief title, reason, date to start, schedules<br>
    trigger:              user click the add habit button (on the side bar)<br>
@@ -8,7 +8,7 @@
 
 
 
-2. EditHabit
+2. EditHabit<br>
    participating actor:  user/participant <br>
    goal:                 user want to edit the title, reason, date to start, and schedules<br>
    trigger:              user click the edit button to enable the editText file<br>
@@ -16,7 +16,7 @@
    postcondition:        after on success, the data of the habit on elasticsearch will be updated<br>
 
 
-3. DeleteHabit
+3. DeleteHabit<br>
    participating actor:  user/participant <br>
    goal:                 user want to delete the record of habit<br>
    trigger:              user click the delete button (after entering the ViewHabit mode)<br>
@@ -25,7 +25,7 @@
 
 
 
-4. ViewHabit
+4. ViewHabit<br>
    participating actor:  user/participant <br>
    goal:                 user want to view what habit need to be done today, and the habit with detailed 
                          information<br>
