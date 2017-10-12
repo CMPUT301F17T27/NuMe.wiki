@@ -40,6 +40,17 @@ This is the View Events page. You can view a list of your Events, and you can cl
 
 1. This is how an event is displayed. It shows what Habit it is part of, what the event was, a picture, if it was added, when it was added, and where the Event took place, if Geolocation was added. 
 
+![Add Habit](https://lh3.googleusercontent.com/Rmh6_rNfSQyT5SSbOiQ1ciwFuLlihaCgcUeKei8NemdCIXl-SzCShWHXSGRQSXA9nVV6hDAQMvvFqvnvDLSgEzqB9d_8erz03kIhvk-xUuNb27cE2tXuboSzx0dnc9ZMCnf9AKgkUd3XIl96y-hL7KGxSStQFuswHIrvlVnbTK6fIR2ElhCA1-N8h3B8bAW-JWDXnUDgH-OhyG9UpgjZZNy8E8ohAUB2BUprGnVk6lZUhN_J2IzYTOW6p6fIXy_foWDTTdPKarL2K7mv9fThmucSTuHUvPOi9zbK0aAJzxmlvaqCi6jwsNUDacSpNQd60D1-1Cuo7xcI4xfLZ3-f-xUDO9iI0qdL-aG_I-vDGRtiLqVMxSyTHrjG2N4tuJj-oezW-tCnaoU3aj_81RzxRnt3PZ8g9imUPIX--GsqS6TJVsFxKUHtsiYL-Yu8cW8fU9N4JQrXcH9M5nFE55mItN4eayvfke4uYn5RMNPwqmLbGydtyUSeX8bkuE0FPdEMJ-GZVmrmsQwzVvcMlaqRIuVc8aeOY9nWE3_zLe6O8ahaL0UaCcwfqHuSOaVrI5dPUh3Cm-b_h-shOvAwkpqgcw0tYvJMFm60EDoLmNRoSA=w343-h600-no)
+
+This is the Add Habit page. The user can add a new Habit to track and add new Events to.
+
+1. This is where you can add a name to the Habit.
+2. You can give a Reason for the user adding this Habit (e.g. to lose weight, to learn all of your lines, etc.).
+3. You can add a Date to start the Habit. If all fields left blank, the Start Date is today. If any of the fields are left blank, the app makes the Start Date the next possible date, based on the fields given.
+4. The Frequency of the Habit is chosen (e.g. Daily, Weekly, Monthly, or a custom one given by the user, like by days of the week, for example).
+5. Click the OK button to add the new Habit.
+6. Click the Cancel button to get out of the page without adding a new Habit. 
+
 # Storyboard
 
 ## Adding an event to a habit
