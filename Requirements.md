@@ -45,10 +45,12 @@
 <br>* Habit is marked as complete
 <br>* User has option to add comments and photo
 <br>* Save Habit
-<br>Exceptions:
+<br>Exceptions: 
+<br>* Comment is too long, Truncate comment
+<br>* Picture is too large, error when uploading 
 <br>Qualities: 
-* Comment no longer than 20 characters
-* Photo can not exceed 65536 bytes
+<br>* Comment no longer than 20 characters
+<br>* Photo can not exceed 65536 bytes
 <br>
 6. EditEvent
 <br>Actors: User
