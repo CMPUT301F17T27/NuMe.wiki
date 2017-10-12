@@ -9,11 +9,11 @@ QA
 
 Sprint 2: Oct 23 - Nov 5 (~2 weeks)
 Implementation of Events.
-5. AddEvent
-6. EditEvent
-7. DeleteEvent
-8. ViewEvent
-QA
+ 5. AddEvent
+ 6. EditEvent
+ 7. DeleteEvent
+ 8. ViewEvent
+ QA
 
 Sprint 3: Nov 6 - Nov 13 (~1 week)
 Implementation of Profiles
