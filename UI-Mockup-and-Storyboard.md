@@ -34,7 +34,7 @@ This is the View Followers page. This allows you to see who's following you, and
 
 1. This is the list of Followers. It shows their names and profile pictures. If you click on one, you will go to their profile.
 
-![Events](https://photos.app.goo.gl/72eML0FgERgl9vOr2)
+![Events](https://lh3.googleusercontent.com/3yOUt9fRNAefYmSQHuY2FjCI2-t8akHmGvTPFlMnueruI43F7y7LI60572Un-NONn_U_50ewPwjqxduifLYsAJ8kAHdzb3fqwDlMlyjZNXG43jcbESSncV-66Q6WW4u54RHcNgWIuVD5cSOkPesWCbXdHl0ddRSrdI8jvWP7rE2TKifJkaflDH0Cope9GQJ0-4i0Q5XNi-NyXtvrcFX4jOSK1dTVrkp79_1tmlPHnvV4ILeRnfP6iRo4l7H4JaIzPFBzGrnYdeRf_AlIwcG6NlxSeeK3gzHdAS0Y-RU0IMSHrLKoyo4ui8WxGJjmx8EwTRcHmI47o2VBPyTsUgQiib3nb2kzImd08q5kg-9aB3zjcAeQD5u4qrCwMzHHW839On0wman-sYmUbS-_9aFW8GAf0NaW0QUpGFr7nBMMTQn9amRO2J58nvmEtlNcbxDKJTx2eRS8FEGYQK-WhC4Fdt6ToIpHaE0QJ78o2mWFpE2xFUzDUyj-Bdn5vZW87Avd0COIYiuiR0IoAPYgRj7Dpje8RMMJWNvrZiUoB5rBUvEu001GiFtr_S4dmiktqlEEXjbatmuRFeZAl61kIe8EYYxamjVl5oT4IGW9fyOwVQ=w341-h600-no)
 
 This is the View Events page. You can view a list of your Events, and you can click on an Event to view its details
 
