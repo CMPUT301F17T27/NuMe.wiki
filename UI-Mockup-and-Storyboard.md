@@ -95,6 +95,14 @@ This is the page for an Event. You can view and edit all of the Event's details,
 6. This button allows you to Delete the Event.
 7. This Done button exits you from this Event page.
 
+![AddProfile](https://lh3.googleusercontent.com/B54CIZ51xm21xwakSUfz3PCFBwPzS0-VNRArWrYbCQxzB2OGS5KMusRSXaMhg7NUqxk4YyIaktymgCHtdc1kx4hkWUbEDmqdHtOxceTC9b8jfZq1MKCX-eawM9YBimygjlkIjlB33ZfK-WJmMwc-CbXmgTUsk33TdyxfZZc_QtSqNv3QwOC1IIa7eZXW5ML13Yl71J-XBBX81TcL6R4sC5yALWMZRooJiLKYYhJEz_imXfawaiN80MRU-_dBOHYzQbGEZOLQO9IkPIqzQgwtPWfE_9ETMl0qjFo6IL2WbiCW9Ao-BbYo9lcLyCRz4EnrTEr0RIBE8spu_v-1sG-4KCiYB7YsEUGMmQ6tIBJlwCmKGdLHZFr_E1trDgFfMDsu_QHm63TzeVqf3smJEaZVFZeatI-NF_Pf-1mdYsHlm9FVK1_4F0RVyGR3yej22biGwYr7Pbk_VWa4suUNhJwDP0yz1kY3R49dTgShwtVWHjggGTFpiKCPL1VHSGJLpKfoBQIkb5oUoECW56--WPuKa93bNe8wRIYWfOreMQjPXhKJky144EO5Kjl3PXCG46nzM3sxLn50o8jqioFux4mUsJFhTb5Z5Y5fOBqj2hfQyA=w343-h600-no)
+
+This is the page to add your Profile. This is the first page you'll ever see in the app, and it likely will only come up the first time you open the app.
+
+1. This is where the user can enter in a personally identifiable Username.
+2. This is where the user can put in an optional profile photo.
+3. The OK button is pressed when the user is ready to create their profile.
+
 # Storyboard
 
 ## Adding an event to a habit
