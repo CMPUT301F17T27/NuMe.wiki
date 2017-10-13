@@ -144,7 +144,7 @@ Now that we have added every detail we can add for an Event, we can press the OK
 
 We are taken back to the "View Habits" page, which is the main page of the app. You will see that the "Go for a run" Habit is now not due until tomorrow. Tap on that Habit again.
 
-![Storyboard8](https://lh3.googleusercontent.com/QUBkXPYSXPNc1ArQmafRlnPb_cw34tpp5kXzaPNztgximzLPE0CEy4-AMSLgfYYC-Q8UbGBxAH9fGwXlh81IWE6ihUVxGShDM16o5SHFfTDJGlVd2Yj_P3EKzK-tQMIimarFs_Qd5KEFy1RW42XrzGXOkDATnbqJmnfYvrOcWz-GDANVS96IPqIi_ypAL2hYKun4Qz08vWtY-qkTqNOBJxmDDg-ldqJoxQtx0DTiw_A-UHF5HrBcd-8veI-iq-lJnVsmp0PN9Fki2EsRqNvhlq7vFVYw7ViNIfOC_K0yo_-lvKqMshoKAv7mPyhgpEzrSRkgvRMkbCyq-Kz9wkrzsaiNutPSgYdLhjLNjJb5IV-sR_LO0sywpCs4kZrgHtLKhyRf8FjOqRCJITKwXeUGr2r2rBvHas2zTrS0RKCzF-7rX-SN9TiUKdLQ2NYeqxHYNWL8o1DAA4cirQ6yP4v6-91ZCY9jH20NxuiOywHcloNBcsazgK8SIo0GIsYh9LidsWgsO3WS_-lVEu0anhnPQhq-Qz9p8qd_qhWjhitXnFE_XGeLjDmKlRXQY7yH5iC0_mYcjfTXWRm3YN7PTzw1hxs7k9pPSTUitXwY_0qwOg=w341-h600-no)
+![Storyboard8](https://lh3.googleusercontent.com/jg4RT8Jdwj039fdXAS2Fugb1zKruEnVFWYYoydrj73ymDHTcTRztANQ9LnW5k9uEh-TmltwkizndFTLaQrHVH6IzoSsY-wD8O5eG_IcdC_s_jNuFXMPAgVDhcZMGt6TUWlJC3nWme7hdSBS_3PQ-PtXoK5Gz-iAP1YLHDZafGt4x26LPhb2ZM7gixlOdgRjTxjGnFUQ-dTajuoFJruXjgNlNGoEHH7jJP4Sfr6KZB7_4eGXKbCypmTW40Ydb6_wIHxwiGC01EFa8MNiU8efqbDXHyv0SVlePRZ0kL1SSvGqzrxF8A6uh2NlHFh5teu3XXGug8Y8vX8h5FALoGv0Lm0Map5zrTRH_wjCgRsnL8ApXe5208YPG03RHSz70uLt5bXsc7noHnO-9ezouk7eDACDC_O0yT4fxro3I6URUnig8ygS7AUjX8bYJMOoAKyJkH1C90R6g-C8zegMVW00_uDB_-nGqda6JrWjHMz26Ds-rqMbZmTo6dk8YUffxStdWWRI_93IApScfGQjsJcgk2b9WsyXkbY5ve6FDQ80ZiLwg7Zjv9wY7vZ7PsV1tMNb_I791AqBcc-ZSd-0dfyeExgYPWZnKVVYEy34aZSngWA=w341-h600-no)
 
 We now have on the "Running" Habit page, on the list of Events, the Event we just added. Tap on this Event to view its details.
 
