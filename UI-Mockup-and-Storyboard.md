@@ -83,7 +83,17 @@ This is the Add Event page. You enter a description of the Event, then you can o
 5. Press the OK button to add the Event.
 6. Press the Cancel button to exit this page without adding an Event.
 
+![Event](https://lh3.googleusercontent.com/K_PR1rwgiafvGe6H8SvCZst1JIB9sG0RrE_w4CirBq5m-URfcWIEcHcr7DnSobnItm0JtZ69jfG_2qFRHlClL605KFeRifyxRipsRUnhtRt27AKN34UuG3OjqgnZfFePrUhghMHrxJyU__9ACfvF-9AO7VO3MrFb-TOjSluT7Qa_uO4vj2FTiff_WKxxD8Rmq48fC3EE6Tflmpkk86jjEgj5vPLtH87SzcgLecgwdu9Z1ZeE6wsp1cJmOxiMZWkETTx36Ad0rLkI9K0OM_PcvEI7W7g3Kk7tkHRjatMKhnIJRxmF3DhaNboZtaRCHsLE5F3bGoWoE2n-a530l8rS_eA2diIyUmF7nOzpjvryEaZy3lk0LXmD2D_Ldw4cd0u2IyB2SG46Bsq4-XybS_FVhqz44iOKHkhXdZpx_H4S1WuvDGT8CpBvs-lCqD61ZRmCi6fglGDW-4v37LZMg1iTiPn6gpi_yCl0dNJY3dCmv2gjkPirMSa_yhant8CwNqBm7GbbIel7-IOXdZjjv5gX0T-MS-rxGlfjORicquVSc9omqnKg5cQcQ1sLkdYxxeBvOhUI7wO_4pQC7udlc_psgiT9u-PzAh8yV2ni6wa0kQ=w339-h600-no)
 
+This is the page for an Event. You can view and edit all of the Event's details, and also delete the Event.
+
+1. This is the Description of the Event that can be edited. 
+2. This is the Comment of the Event that can be edited or added. 
+3. This is the Date of the Event.
+4. This is the Photo of the Event that can be edited or added.
+5. This is the Location of the Event that can be edited or added.
+6. This button allows you to Delete the Event.
+7. This Done button exits you from this Event page.
 
 # Storyboard
 
