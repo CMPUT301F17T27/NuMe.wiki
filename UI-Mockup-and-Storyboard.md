@@ -116,6 +116,10 @@ This is the page for someone's Profile. You can view their details, follow them,
 
 ## Adding an event to a habit
 
+![Storyboard1](https://lh3.googleusercontent.com/fs8Ga-VQ4DwY04baD4MZ_sggMyUEk4D7UUHrlzR5Ew3CJ2s-g-3qmGw5UTeFQdJBb9Axz7g8gU1YgbMFMJGiNnY3t01jcnK4YzdMSHIl96casqIrfdiFFIAEW5uRLBm0plQRpb7aMN-KUWKmtTqIU1SQSq1VA7guWMylcUgToxvTf37XbLO8PysnDAiV2njdn4cnf0LPFGIwKKWbjFDdyx96Ika4MHc7PR3PloUCrCy5qMLLsI-42DFgpiMAPxenlS1gmBlQ_KBCHkvxHR49uCEMiJW-uIlVzymhFWDLY4wQvQNpAJonkO9gFnr5aYCOc9AYACIQFffoOi9A52XOA83sLjAnYOSjQPuyu0wRFxKm-VOZUI4yGv_rGMM8YSoHYo2Vao382_dohWsqMjvf10T3qGisdhUBRbW5AZEmyB1QMYSuxuLKvkv3UDhTwDMbdEZjJmr1uJS7_cdPUxfwBxpaJuE5QN-gM21CxCrA9veIftc2FPmUL3lHxwgkD5YuFWzwvbZLbcy5YIwe55TIaSqZ_KOfKXCxzRfxbPVgbNT9jG9w_9OQyAxnNTYitiqZPxKeBgR9cn5u7vOSwD0LVnbnnFUZ3Qu7qUIFP89PeQ=w342-h600-no)
+
+To add an Event to a Habit, we must choose a Habit that we want to create an Event for. We'll choose the "go for a run" Habit. Go to the "View Habits" screen and tap on the "go for a run" Habit.
+
 # License for art used in mockups
 
 All images are taken from openclipart.org and are public domain under the CC0 1.0 Universal licence (https://creativecommons.org/publicdomain/zero/1.0/)
