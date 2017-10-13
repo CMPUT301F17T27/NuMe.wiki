@@ -83,6 +83,8 @@ This is the Add Event page. You enter a description of the Event, then you can o
 5. Press the OK button to add the Event.
 6. Press the Cancel button to exit this page without adding an Event.
 
+
+
 # Storyboard
 
 ## Adding an event to a habit
