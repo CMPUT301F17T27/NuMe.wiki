@@ -63,6 +63,15 @@ This is the Follow Someone page. You can search for fellow users, click their pr
 
 This is the page for a Habit. It shows you the details of the Habit, allows you to edit the details, view and add new events, and delete the Habit.
 
+1. The name of the Habit is presented. An Edit button allows you to open a pop-up to change the name.
+2. The Reason for the Habit is presented, as is an Edit button to change it. 
+3. The Frequency for the Habit is presented, as is an Edit button to change it. 
+4. This is a list of the Events in this Habit, and an Add Event button allows you to add a Habit.
+5. This is an Event that you can click on to view and edit details, and to delete an Event. It has the description of the Event, the date and time, and, if they exist, a picture and a location.
+6. This is the status to show how consistent you are with your habit. It might say "Great!" and show a green circle if you're keeping up with the Habit, "Slowing down" and a yellow circle if you missed an Event, and "Stopped" and a red circle if you missed a few Events.
+7. This button allows you to delete the Habit.
+8. This button gets you out of this page to the main page.
+
 # Storyboard
 
 ## Adding an event to a habit
