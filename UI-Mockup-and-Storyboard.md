@@ -103,6 +103,15 @@ This is the page to add your Profile. This is the first page you'll ever see in 
 2. This is where the user can put in an optional profile photo.
 3. The OK button is pressed when the user is ready to create their profile.
 
+![Profile](https://lh3.googleusercontent.com/Dmvg6_0erxMD_-csPkqs_XcFya5UjOdamg5FEN4iv7xAcYMu0_wDclna1pD_kesG7caJled42sfB290Sjw_5R610CGIJNq7aFlojHEtBUdVtWyvYzabRJ6gf96TSGtcMLhDUJC43w4N07vHjeixZYYS9TTDvImsdBAipZchQBIJ8G3PFRHj2JyXJrv-6pcMbIpKAzCgmIfRylaWC_Nhz8UGEbgZfvBSWv2fG9nHDYPKfEqCFBCA2W4x0PyXcMK9YgC-Ek1ptgW5PEMoEMXMI-8HuJiGlTIoY9N9ygdWY0uU1-awNdDxrPm3IzhjxpzbQMhzX4m5jan85NK55yFkSOZOg1r-jvcb1febMhhguKH0gZjqlOV79pU5zAUHY4NgAToj8OVnswNjsumq4km9X4mKzJD4sDw2Mc3VaQ3ucMW51hCamNohBvOowCCH4jOj5tv7712orSLBHAHq3yYvBJkPqnrRGao9TyPu_tfNWMMyZXl1Rl5NVJzBLDS7qhLMJjeY-XW7TIJTCudQTvsH4CBV6RG7UNFlilFZtPQH_BWaAnI9vJBunrYdvX6VyZyNnVvTXKroc44kp_5X9-D6fdz1U3O6XuQQmoYCQXmwbzA=w342-h600-no)
+
+This is the page for someone's Profile. You can view their details, follow them, and see what their Habits and Events are.
+
+1. This shows details about the user, like their Username and Profile Photo.
+2. This allows a user to Follow this user.
+3. This shows a list of Habits of this user that other users can click on and look at.
+4. This shows a list of Events of this user that other users can click on and look at.
+
 # Storyboard
 
 ## Adding an event to a habit
