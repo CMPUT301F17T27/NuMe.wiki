@@ -59,6 +59,10 @@ This is the Follow Someone page. You can search for fellow users, click their pr
 2. This is the Search results. It shows the user's name and profile picture, and you can click this to access their profile.
 3. This is a Follow button that you could click to follow the user.
 
+![Habit](https://lh3.googleusercontent.com/8p1PgQwTMMHx6aSxoMxZO3PpezFZlZ9jWj631rbDSVyeQEHYnM_zBFgNe8mM55JEM0OpaoR0Zt4bN8TqhkivvxJrb3jrDTlpbpQ58LY-EhoJGfZCLTPDAnMi6sJvAyTJVkYUjnlsfNWuoolqZl3LMPZOoD1WmWMSLk1FX44GzF5ODlsHcqvUZQOlA5yOBRzryPJux_mYh3hvAC2ZW7ZvebevDWtT5BE4aTocTt236UmH7Lecz0kIQpvtF_Swm30q6Q8umKJXtbfnCvxUkKeIGHKWdKtKQmiUjw5oTk02EUEfnSmZn3j5ujznQPxDeHY4Q9MstuLwmaNXDp0XVQiJTyehQYxael0wqWOkUWAlA9H2YCt2pQUlvqlFaFM_YOzEW0F5YM4BoosjLBpN0Zx5u3_vR4I7hjw6ioZ-CFqOCTjyktnDRvPYKAI7zRJaSbeksnlUMwql2nT2y5IRfq9n0gDNj6ARXeiB3ZAcPAOJLKx1o6zVzhOxWlMR3JK0AT79mf8WxciCe8kf4042EtFpsJJUpPeO0pNiPRHiTyouwDeDhJD4fSw66d5O7HurHYJFl2YdVZo_xg40JHqDIl96d37C7AD_igYA5zjFybmRLg=w342-h600-no)
+
+This is the page for a Habit. It shows you the details of the Habit, allows you to edit the details, view and add new events, and delete the Habit.
+
 # Storyboard
 
 ## Adding an event to a habit
