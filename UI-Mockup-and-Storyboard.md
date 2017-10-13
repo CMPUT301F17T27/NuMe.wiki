@@ -72,6 +72,17 @@ This is the page for a Habit. It shows you the details of the Habit, allows you 
 7. This button allows you to delete the Habit.
 8. This button gets you out of this page to the main page.
 
+![AddEvent](https://lh3.googleusercontent.com/7WvHaRcdHa44609LAvjOxJv8YO7FSSdgs2rgZWrBc5wig4EPlVIZGxTS8tm5M0r6tSF-CcCk67mqlj9tV-oDTB8Q-bJ-0InKkDYUW5cewkPfmtgpxZc04XIUmTMExnrU83eAE3DBqSWz3kgMTypVA-U6aIMkTfCIJz9g_7agZ_Nd-WrJW25V9nnrBEQMqOuuvEZbxshMT3_Bb8pBMdgsYdOWLjn-qEeisaM7V6bYYQQK-K3nBxfXtVUd789SE5on2d1FnvqEKO73iMdgHWsC0UOBxoneoqnUYlAA7ameyyE4OklbtD7mZJMs41aCEU7mpitktNValIsTp0tseWG2fhtM6pAFeubJBJZhVN27Cro7FPHErUu5MgzvWNrVyRtXZ3BT4ufoHWHJf-ubjtg4X4EsQz4vcSE7wTbYI7arPBxX3hUWZmuuX5NyR1ndLvaKsukGzOj_FxXTtw5K___wGl-q4OhJWYhjfp8__h5rNQhhsQYXCYfdj306qPeZf3iuSLjSYhnX8ULFmAhFIlfkPnBDX_WJITPj60HcBK1lf8Kg0E6CTyWWY4VV7hV36E5sbmjQ23RoeqyPJiIH8zWnqDZgTi1sSq4wgjQ_pCTr6g=w340-h600-no)
+
+This is the Add Event page. You enter a description of the Event, then you can optionally add a comment, photo, and location.
+
+1. This is the box for entering in the Description of an Event.
+2. This is the box to add an optional Comment.
+3. You can add a Photo to your Event here.
+4. You can add a Location to your Event here.
+5. Press the OK button to add the Event.
+6. Press the Cancel button to exit this page without adding an Event.
+
 # Storyboard
 
 ## Adding an event to a habit
