@@ -120,6 +120,10 @@ This is the page for someone's Profile. You can view their details, follow them,
 
 To add an Event to a Habit, we must choose a Habit that we want to create an Event for. We'll choose the "go for a run" Habit. Go to the "View Habits" screen and tap on the "go for a run" Habit.
 
+![Storyboard2](https://lh3.googleusercontent.com/BvquVfoiuuDQwSNadPK0S7rbdMtOkv_FKJwRl1lSz5EbJJ9d5VJ8SzUdXsgE1Hcsgt3RB6eDdUls8QiuFpAFWNBkQ8roMwNgizzpmHMVVxbEirZzCp7nJDoEp3tY2OeysVMG0n7FAuMYC9BaL1r8YKmL16UxflxXWCBVdoE-1HN4D0p5AYgZbjsgc2MyYhQtsoLVK4s0wgXj9aCKDBEC4I1DU1lT2x5VV5tB6BtKU3HBZ0snNOdyiRtr2oPiFf7p7lCrOEfnTjxFORboc4KGVDeyoshITBttNuMizYdiIHG3jFmAycJMcbF45TyZ5xwjaW_lil3lWtd_JAG_ZGrPEaVE2NFOWvd1wRwWaT_zMvlxSQQYvFSbhG_YW1T-CboX9cLersmFp9jYRjLYQtAgWABV3LTN9THHvEaNT7izQV60m-10y_p7UplsSH60xmnDoVPypZ01zkjH8CXd4jBsRuqIbzkm1nJ7HfbOlpsDob5mFR-eViye59ZQkGlau2A5CV6Ofz7C0b0toXkrdaI5qUXazV6eexsL7fwyhStl5-iwHPStZkKyo9-CPpj1yEKj58uY7ZoqSIeQYC-d0Ss92MTHz8CvzclncrqgIR2ICQ=w346-h600-no)
+
+We are taken to the Habit page for the "Running" Habit. Right above the list of Events for this Habit, we have an "Add Event" button. Tap that button to go to the "Add Event" page.
+
 # License for art used in mockups
 
 All images are taken from openclipart.org and are public domain under the CC0 1.0 Universal licence (https://creativecommons.org/publicdomain/zero/1.0/)
