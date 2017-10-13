@@ -51,6 +51,14 @@ This is the Add Habit page. The user can add a new Habit to track and add new Ev
 5. Click the OK button to add the new Habit.
 6. Click the Cancel button to get out of the page without adding a new Habit. 
 
+![FollowerSearch](https://lh3.googleusercontent.com/TQKQE9wfG9aWacweRuUprGoIXZdRQyLLW0c8qH54OCBLaR6O1FjRF0smMO-6tp_OIrwB1XGgcGWGIhe0y98LW_RpDvayy3vCFkIS-6yN5UZY8WMQMlJm2naWEtuODHGHVEI1YpH5gLlAVnBU61Qh6JK5AMCzwJAm-dwETYaQHdvjYDGjgQ8CsMMFddyqgCcuLj-elHvzCSrGO0cLacg_WAeT5fRMgpTJA1x3MGKMvoGUNuPOin3mpV7cYaWoiGBVqm5O8LLb8D79uyqppdgLrGD_seTb160SpTJ34Ms_cK3UVlrUtsJYp5o_mv7kczSIDFvRqiSQNA5PvE4EYsNK5qDB0-VneXZXC0DZmvw9IvPXvGz-TugxomAwMibtYF6ff8FZJn8mQN9XrGf-1ifsr2q1oZvDqiv-Yfk8axCfxOfK4ORZNnaQHQ_tZakiVyo076jHxkqdlinkw2e50Nkhj4aeAIdlgBONb4HLrZ6-XvcZmitBzR7tOGlp_n7O-UZ_PwpSC9M2LS31Nd-Tgx_1Pap1NJYhgJDpitLa-DTGRIo6429jar4N2B-qOP9uIBQ8g1R9lCqXqOYNWByXv-cKVYR9QYIwQjmlDXnnHLTvpA=w339-h600-no)
+
+This is the Follow Someone page. You can search for fellow users, click their profiles, and follow them.
+
+1. This is a Search bar. You can use it to look for users.
+2. This is the Search results. It shows the user's name and profile picture, and you can click this to access their profile.
+3. This is a Follow button that you could click to follow the user.
+
 # Storyboard
 
 ## Adding an event to a habit
