@@ -7,7 +7,7 @@ This is the main menu that opens when you open the app. It shows the list of Hab
 1. This icon takes you to a pop-up menu to go to other pages. It is accessible from every screen.
 2. This is the list of Habits, ordered by how soon you need to add an event to it. If you click on a Habit, it will take you to a screen that will allow you to edit the Habit, delete the Habit, or add an event for the Habit.
 
-![Menu](https://lh3.googleusercontent.com/Eap8Iik_sgC-zCKALOhFf9tNFRTipDuPFLNrieLvgrGPYgq4DkKl75nmeT2fSf0Qjvs7dc-aJKVxFYuRr4_QhHa2pVEPdbOOr9WdbTGKFreJC_A6zrZc6j-_v6Vv96OMOY_9kC0z2Fdp-AiywpfTKL_1lVv6dxZtYTBOVSZnRBq8i8_frT25ClHpBBSRSS__mUHL82qYiknkC09IPowiGupaM8JRYbUnJQCwA8otaMHSizUZ063Kd6cmU6-ZA-9OYucdve3BzuPsxXuCZZpCj9beVH7Kw0YeQtZ2R0g30xmdy0dBaJ3rJ-8Nw2-vy9J2s7SAZjZZqhH0rjFl44MflBxGZV2i_6aijZT8LG9mHIsSTHL6DSDUfnMTSAe7V_LsjIBaCQ9uf5609IaGL_uVZOo4_HtkWuKCO8KzXmdxiauax3g42rNdx6O1VNTAXhwKLGNxjQg1I10QyPq7EdvrVBQTbSA1VABIHTGJI8CBUskg2s0sglaU8aBiR0F_MJshUoAlizsy8o2LR1gvRbeRlJSeihMKKu_9Ws9tfzAdDFal4ByOMdknB6wUF4-nMFG_8nPEt7bkOV0Ug6hkAB7tVmDX576xQARRRjhtZEr0ug=w333-h600-no)
+![Menu](https://78.media.tumblr.com/65a86c362ecd5111725a8431ddbbab6c/tumblr_oxsu201D991ri8iwoo5_400.png)
 
 This is the pop-up menu, accessible from every page of NuMe. When you click the menu icon at the top-right of the screen, this menu opens, allowing you to access the other pages of the app.
 
