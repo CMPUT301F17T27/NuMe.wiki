@@ -59,7 +59,7 @@ This is the Follow Someone page. You can search for fellow users, click their pr
 2. This is the Search results. It shows the user's name and profile picture, and you can click this to access their profile.
 3. This is a Follow button that you could click to follow the user.
 
-![Habit](https://lh3.googleusercontent.com/8p1PgQwTMMHx6aSxoMxZO3PpezFZlZ9jWj631rbDSVyeQEHYnM_zBFgNe8mM55JEM0OpaoR0Zt4bN8TqhkivvxJrb3jrDTlpbpQ58LY-EhoJGfZCLTPDAnMi6sJvAyTJVkYUjnlsfNWuoolqZl3LMPZOoD1WmWMSLk1FX44GzF5ODlsHcqvUZQOlA5yOBRzryPJux_mYh3hvAC2ZW7ZvebevDWtT5BE4aTocTt236UmH7Lecz0kIQpvtF_Swm30q6Q8umKJXtbfnCvxUkKeIGHKWdKtKQmiUjw5oTk02EUEfnSmZn3j5ujznQPxDeHY4Q9MstuLwmaNXDp0XVQiJTyehQYxael0wqWOkUWAlA9H2YCt2pQUlvqlFaFM_YOzEW0F5YM4BoosjLBpN0Zx5u3_vR4I7hjw6ioZ-CFqOCTjyktnDRvPYKAI7zRJaSbeksnlUMwql2nT2y5IRfq9n0gDNj6ARXeiB3ZAcPAOJLKx1o6zVzhOxWlMR3JK0AT79mf8WxciCe8kf4042EtFpsJJUpPeO0pNiPRHiTyouwDeDhJD4fSw66d5O7HurHYJFl2YdVZo_xg40JHqDIl96d37C7AD_igYA5zjFybmRLg=w342-h600-no)
+![Habit](https://78.media.tumblr.com/536f6b1f6c8ae94e82d121cc5b595627/tumblr_oxsu201D991ri8iwoo9_400.png)
 
 This is the page for a Habit. It shows you the details of the Habit, allows you to edit the details, view and add new events, and delete the Habit.
 
@@ -72,7 +72,7 @@ This is the page for a Habit. It shows you the details of the Habit, allows you 
 7. This button allows you to delete the Habit.
 8. This button gets you out of this page to the main page.
 
-![AddEvent](https://lh3.googleusercontent.com/7WvHaRcdHa44609LAvjOxJv8YO7FSSdgs2rgZWrBc5wig4EPlVIZGxTS8tm5M0r6tSF-CcCk67mqlj9tV-oDTB8Q-bJ-0InKkDYUW5cewkPfmtgpxZc04XIUmTMExnrU83eAE3DBqSWz3kgMTypVA-U6aIMkTfCIJz9g_7agZ_Nd-WrJW25V9nnrBEQMqOuuvEZbxshMT3_Bb8pBMdgsYdOWLjn-qEeisaM7V6bYYQQK-K3nBxfXtVUd789SE5on2d1FnvqEKO73iMdgHWsC0UOBxoneoqnUYlAA7ameyyE4OklbtD7mZJMs41aCEU7mpitktNValIsTp0tseWG2fhtM6pAFeubJBJZhVN27Cro7FPHErUu5MgzvWNrVyRtXZ3BT4ufoHWHJf-ubjtg4X4EsQz4vcSE7wTbYI7arPBxX3hUWZmuuX5NyR1ndLvaKsukGzOj_FxXTtw5K___wGl-q4OhJWYhjfp8__h5rNQhhsQYXCYfdj306qPeZf3iuSLjSYhnX8ULFmAhFIlfkPnBDX_WJITPj60HcBK1lf8Kg0E6CTyWWY4VV7hV36E5sbmjQ23RoeqyPJiIH8zWnqDZgTi1sSq4wgjQ_pCTr6g=w340-h600-no)
+![AddEvent](https://78.media.tumblr.com/a309b71ad649b225ef071ea49f918083/tumblr_oxsu201D991ri8iwoo2_400.png)
 
 This is the Add Event page. You enter a description of the Event, then you can optionally add a comment, photo, and location.
 
