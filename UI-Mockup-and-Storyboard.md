@@ -83,7 +83,7 @@ This is the Add Event page. You enter a description of the Event, then you can o
 5. Press the OK button to add the Event.
 6. Press the Cancel button to exit this page without adding an Event.
 
-![Event](https://lh3.googleusercontent.com/K_PR1rwgiafvGe6H8SvCZst1JIB9sG0RrE_w4CirBq5m-URfcWIEcHcr7DnSobnItm0JtZ69jfG_2qFRHlClL605KFeRifyxRipsRUnhtRt27AKN34UuG3OjqgnZfFePrUhghMHrxJyU__9ACfvF-9AO7VO3MrFb-TOjSluT7Qa_uO4vj2FTiff_WKxxD8Rmq48fC3EE6Tflmpkk86jjEgj5vPLtH87SzcgLecgwdu9Z1ZeE6wsp1cJmOxiMZWkETTx36Ad0rLkI9K0OM_PcvEI7W7g3Kk7tkHRjatMKhnIJRxmF3DhaNboZtaRCHsLE5F3bGoWoE2n-a530l8rS_eA2diIyUmF7nOzpjvryEaZy3lk0LXmD2D_Ldw4cd0u2IyB2SG46Bsq4-XybS_FVhqz44iOKHkhXdZpx_H4S1WuvDGT8CpBvs-lCqD61ZRmCi6fglGDW-4v37LZMg1iTiPn6gpi_yCl0dNJY3dCmv2gjkPirMSa_yhant8CwNqBm7GbbIel7-IOXdZjjv5gX0T-MS-rxGlfjORicquVSc9omqnKg5cQcQ1sLkdYxxeBvOhUI7wO_4pQC7udlc_psgiT9u-PzAh8yV2ni6wa0kQ=w339-h600-no)
+![Event](https://78.media.tumblr.com/8960d90218bbaa85670f1d31b12c0c46/tumblr_oxsu201D991ri8iwoo3_400.png)
 
 This is the page for an Event. You can view and edit all of the Event's details, and also delete the Event.
 
@@ -95,7 +95,7 @@ This is the page for an Event. You can view and edit all of the Event's details,
 6. This button allows you to Delete the Event.
 7. This Done button exits you from this Event page.
 
-![AddProfile](https://lh3.googleusercontent.com/B54CIZ51xm21xwakSUfz3PCFBwPzS0-VNRArWrYbCQxzB2OGS5KMusRSXaMhg7NUqxk4YyIaktymgCHtdc1kx4hkWUbEDmqdHtOxceTC9b8jfZq1MKCX-eawM9YBimygjlkIjlB33ZfK-WJmMwc-CbXmgTUsk33TdyxfZZc_QtSqNv3QwOC1IIa7eZXW5ML13Yl71J-XBBX81TcL6R4sC5yALWMZRooJiLKYYhJEz_imXfawaiN80MRU-_dBOHYzQbGEZOLQO9IkPIqzQgwtPWfE_9ETMl0qjFo6IL2WbiCW9Ao-BbYo9lcLyCRz4EnrTEr0RIBE8spu_v-1sG-4KCiYB7YsEUGMmQ6tIBJlwCmKGdLHZFr_E1trDgFfMDsu_QHm63TzeVqf3smJEaZVFZeatI-NF_Pf-1mdYsHlm9FVK1_4F0RVyGR3yej22biGwYr7Pbk_VWa4suUNhJwDP0yz1kY3R49dTgShwtVWHjggGTFpiKCPL1VHSGJLpKfoBQIkb5oUoECW56--WPuKa93bNe8wRIYWfOreMQjPXhKJky144EO5Kjl3PXCG46nzM3sxLn50o8jqioFux4mUsJFhTb5Z5Y5fOBqj2hfQyA=w343-h600-no)
+![AddProfile](https://78.media.tumblr.com/be3747252c98162d46ec8671e22dbbc4/tumblr_oxsu3gQaJC1ri8iwoo8_400.png)
 
 This is the page to add your Profile. This is the first page you'll ever see in the app, and it likely will only come up the first time you open the app.
 
@@ -103,7 +103,7 @@ This is the page to add your Profile. This is the first page you'll ever see in 
 2. This is where the user can put in an optional profile photo.
 3. The OK button is pressed when the user is ready to create their profile.
 
-![Profile](https://lh3.googleusercontent.com/Dmvg6_0erxMD_-csPkqs_XcFya5UjOdamg5FEN4iv7xAcYMu0_wDclna1pD_kesG7caJled42sfB290Sjw_5R610CGIJNq7aFlojHEtBUdVtWyvYzabRJ6gf96TSGtcMLhDUJC43w4N07vHjeixZYYS9TTDvImsdBAipZchQBIJ8G3PFRHj2JyXJrv-6pcMbIpKAzCgmIfRylaWC_Nhz8UGEbgZfvBSWv2fG9nHDYPKfEqCFBCA2W4x0PyXcMK9YgC-Ek1ptgW5PEMoEMXMI-8HuJiGlTIoY9N9ygdWY0uU1-awNdDxrPm3IzhjxpzbQMhzX4m5jan85NK55yFkSOZOg1r-jvcb1febMhhguKH0gZjqlOV79pU5zAUHY4NgAToj8OVnswNjsumq4km9X4mKzJD4sDw2Mc3VaQ3ucMW51hCamNohBvOowCCH4jOj5tv7712orSLBHAHq3yYvBJkPqnrRGao9TyPu_tfNWMMyZXl1Rl5NVJzBLDS7qhLMJjeY-XW7TIJTCudQTvsH4CBV6RG7UNFlilFZtPQH_BWaAnI9vJBunrYdvX6VyZyNnVvTXKroc44kp_5X9-D6fdz1U3O6XuQQmoYCQXmwbzA=w342-h600-no)
+![Profile](https://78.media.tumblr.com/24f90291e05291998ac482457a62fc55/tumblr_oxsu3gQaJC1ri8iwoo9_400.png)
 
 This is the page for someone's Profile. You can view their details, follow them, and see what their Habits and Events are.
 
