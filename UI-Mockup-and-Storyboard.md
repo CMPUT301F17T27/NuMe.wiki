@@ -34,13 +34,13 @@ This is the View Followers page. This allows you to see who's following you, and
 
 1. This is the list of Followers. It shows their names and profile pictures. If you click on one, you will go to their profile.
 
-![Events](https://lh3.googleusercontent.com/3yOUt9fRNAefYmSQHuY2FjCI2-t8akHmGvTPFlMnueruI43F7y7LI60572Un-NONn_U_50ewPwjqxduifLYsAJ8kAHdzb3fqwDlMlyjZNXG43jcbESSncV-66Q6WW4u54RHcNgWIuVD5cSOkPesWCbXdHl0ddRSrdI8jvWP7rE2TKifJkaflDH0Cope9GQJ0-4i0Q5XNi-NyXtvrcFX4jOSK1dTVrkp79_1tmlPHnvV4ILeRnfP6iRo4l7H4JaIzPFBzGrnYdeRf_AlIwcG6NlxSeeK3gzHdAS0Y-RU0IMSHrLKoyo4ui8WxGJjmx8EwTRcHmI47o2VBPyTsUgQiib3nb2kzImd08q5kg-9aB3zjcAeQD5u4qrCwMzHHW839On0wman-sYmUbS-_9aFW8GAf0NaW0QUpGFr7nBMMTQn9amRO2J58nvmEtlNcbxDKJTx2eRS8FEGYQK-WhC4Fdt6ToIpHaE0QJ78o2mWFpE2xFUzDUyj-Bdn5vZW87Avd0COIYiuiR0IoAPYgRj7Dpje8RMMJWNvrZiUoB5rBUvEu001GiFtr_S4dmiktqlEEXjbatmuRFeZAl61kIe8EYYxamjVl5oT4IGW9fyOwVQ=w341-h600-no)
+![Events](https://78.media.tumblr.com/acefa4244f1122f043ce3968a755ad12/tumblr_oxsu201D991ri8iwoo7_400.png)
 
 This is the View Events page. You can view a list of your Events, and you can click on an Event to view its details
 
 1. This is how an event is displayed. It shows what Habit it is part of, what the event was, a picture, if it was added, when it was added, and where the Event took place, if Geolocation was added. 
 
-![Add Habit](https://lh3.googleusercontent.com/Rmh6_rNfSQyT5SSbOiQ1ciwFuLlihaCgcUeKei8NemdCIXl-SzCShWHXSGRQSXA9nVV6hDAQMvvFqvnvDLSgEzqB9d_8erz03kIhvk-xUuNb27cE2tXuboSzx0dnc9ZMCnf9AKgkUd3XIl96y-hL7KGxSStQFuswHIrvlVnbTK6fIR2ElhCA1-N8h3B8bAW-JWDXnUDgH-OhyG9UpgjZZNy8E8ohAUB2BUprGnVk6lZUhN_J2IzYTOW6p6fIXy_foWDTTdPKarL2K7mv9fThmucSTuHUvPOi9zbK0aAJzxmlvaqCi6jwsNUDacSpNQd60D1-1Cuo7xcI4xfLZ3-f-xUDO9iI0qdL-aG_I-vDGRtiLqVMxSyTHrjG2N4tuJj-oezW-tCnaoU3aj_81RzxRnt3PZ8g9imUPIX--GsqS6TJVsFxKUHtsiYL-Yu8cW8fU9N4JQrXcH9M5nFE55mItN4eayvfke4uYn5RMNPwqmLbGydtyUSeX8bkuE0FPdEMJ-GZVmrmsQwzVvcMlaqRIuVc8aeOY9nWE3_zLe6O8ahaL0UaCcwfqHuSOaVrI5dPUh3Cm-b_h-shOvAwkpqgcw0tYvJMFm60EDoLmNRoSA=w343-h600-no)
+![Add Habit](https://78.media.tumblr.com/d4bc8946a3fa0c56bf133b33c34da82c/tumblr_oxsu201D991ri8iwoo8_400.png)
 
 This is the Add Habit page. The user can add a new Habit to track and add new Events to.
 
@@ -51,7 +51,7 @@ This is the Add Habit page. The user can add a new Habit to track and add new Ev
 5. Click the OK button to add the new Habit.
 6. Click the Cancel button to get out of the page without adding a new Habit. 
 
-![FollowerSearch](https://lh3.googleusercontent.com/TQKQE9wfG9aWacweRuUprGoIXZdRQyLLW0c8qH54OCBLaR6O1FjRF0smMO-6tp_OIrwB1XGgcGWGIhe0y98LW_RpDvayy3vCFkIS-6yN5UZY8WMQMlJm2naWEtuODHGHVEI1YpH5gLlAVnBU61Qh6JK5AMCzwJAm-dwETYaQHdvjYDGjgQ8CsMMFddyqgCcuLj-elHvzCSrGO0cLacg_WAeT5fRMgpTJA1x3MGKMvoGUNuPOin3mpV7cYaWoiGBVqm5O8LLb8D79uyqppdgLrGD_seTb160SpTJ34Ms_cK3UVlrUtsJYp5o_mv7kczSIDFvRqiSQNA5PvE4EYsNK5qDB0-VneXZXC0DZmvw9IvPXvGz-TugxomAwMibtYF6ff8FZJn8mQN9XrGf-1ifsr2q1oZvDqiv-Yfk8axCfxOfK4ORZNnaQHQ_tZakiVyo076jHxkqdlinkw2e50Nkhj4aeAIdlgBONb4HLrZ6-XvcZmitBzR7tOGlp_n7O-UZ_PwpSC9M2LS31Nd-Tgx_1Pap1NJYhgJDpitLa-DTGRIo6429jar4N2B-qOP9uIBQ8g1R9lCqXqOYNWByXv-cKVYR9QYIwQjmlDXnnHLTvpA=w339-h600-no)
+![FollowerSearch](https://78.media.tumblr.com/401f5c1fa34d136f219c8af0debf5c34/tumblr_oxsu201D991ri8iwoo1_400.png)
 
 This is the Follow Someone page. You can search for fellow users, click their profiles, and follow them.
 
