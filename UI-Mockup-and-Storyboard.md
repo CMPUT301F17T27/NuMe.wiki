@@ -1,6 +1,6 @@
 # User Interface
 
-![Main Menu](https://lh3.googleusercontent.com/y4Gs3J2eHgQqzXp0plQjMLtkA_osyHF8Xi7IeG9eozDzX8s6Y_Koltk2X5BogZBKB5S5S7mjfrdl_2yRGZKrwXgo6Mppu__hHrOc_nm7SoY0mdI6FqEesiLvUNKuyoOLQb-9piZvs6WP2jMVIOKaAV5-4Ogg8IhbypLsk1Lc1ET3AVuzAEcmrgT3wx9wUTYl5U0B8Tg16jbVPCJOs6n7UYLEa-nxHho10bDNWwRnH968DeQRbVNjo9u_kkeeLbMTjSNuHLpK26aw0yc8AEf2azTWleDT_DH52mEAZqZYcPhjGYTrhgrQSFnnNi0s_Tdee6FU_A_bIf1ZnK5s1SOe9Ilkm-H63qOVjtwrG2DPd68YP6AsqhH8kghDlz_sbaiGvN4mwepIX14wNHmdKlp7few13x6Lp3fDDFFnhZMPIaRXtEDZam-MioutwPxREizLBarx6zjGoJ7AfzMSwYcZsEru1PV1fUAKUtnt3i7TzexiucjSjj4GYa97_GvsMxWa4PeStBKRMU4COsFzy2SolgVOErLI90Xde51SnExf5pNW0IZDUQJo8j0OkjpZKrQEkr4FnaJ9748P-RdLxXrqzXr6SyjYT84QdMtuVd8rYw=w342-h600-no)
+![Main Menu](https://78.media.tumblr.com/807f1691a9cd8af446a86fed4cc5910b/tumblr_oxsu201D991ri8iwoo4_400.png)
 
 This is the main menu that opens when you open the app. It shows the list of Habits that are coming up for the user to add an Event to and keep the habit up.
 
