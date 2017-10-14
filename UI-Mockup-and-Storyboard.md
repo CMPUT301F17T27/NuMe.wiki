@@ -144,11 +144,11 @@ Now that we have added every detail we can add for an Event, we can press the OK
 
 We are taken back to the "View Habits" page, which is the main page of the app. You will see that the "Go for a run" Habit is now not due until tomorrow. Tap on that Habit again.
 
-![Storyboard8](https://lh3.googleusercontent.com/jg4RT8Jdwj039fdXAS2Fugb1zKruEnVFWYYoydrj73ymDHTcTRztANQ9LnW5k9uEh-TmltwkizndFTLaQrHVH6IzoSsY-wD8O5eG_IcdC_s_jNuFXMPAgVDhcZMGt6TUWlJC3nWme7hdSBS_3PQ-PtXoK5Gz-iAP1YLHDZafGt4x26LPhb2ZM7gixlOdgRjTxjGnFUQ-dTajuoFJruXjgNlNGoEHH7jJP4Sfr6KZB7_4eGXKbCypmTW40Ydb6_wIHxwiGC01EFa8MNiU8efqbDXHyv0SVlePRZ0kL1SSvGqzrxF8A6uh2NlHFh5teu3XXGug8Y8vX8h5FALoGv0Lm0Map5zrTRH_wjCgRsnL8ApXe5208YPG03RHSz70uLt5bXsc7noHnO-9ezouk7eDACDC_O0yT4fxro3I6URUnig8ygS7AUjX8bYJMOoAKyJkH1C90R6g-C8zegMVW00_uDB_-nGqda6JrWjHMz26Ds-rqMbZmTo6dk8YUffxStdWWRI_93IApScfGQjsJcgk2b9WsyXkbY5ve6FDQ80ZiLwg7Zjv9wY7vZ7PsV1tMNb_I791AqBcc-ZSd-0dfyeExgYPWZnKVVYEy34aZSngWA=w341-h600-no)
+![Storyboard8](https://78.media.tumblr.com/9994452ef9543cb461ce3f82dd06b5f3/tumblr_oxsu4ti8YH1ri8iwoo1_400.png)
 
 We now have on the "Running" Habit page, on the list of Events, the Event we just added. Tap on this Event to view its details.
 
-![Storyboard9](https://lh3.googleusercontent.com/Twn_1AEv_3Gr31gQWONPQ_CxG6YCNTkiGmmaR2mAbN0tK2sX-VvwtAHEM8hHVFZdBZ6_d8Pw1or4z3tKXdyM8Ku_StuJP6X2Zn99rt9GGa8EImwXdGST5FS19sj9ZRWxa8KzUVaPnHs9GrsAA1_qJIYdAM-qduNAee2OFKbxaxFEAiFEdK7nZbkGOY8FXUZTNUBE7P-durxzuFfaWqCYQupOohmmWsybONoqR_w1ohm6gps0zayuMlsklk0GswH7VYKIMU1LsW09XDyInTabtsXCTDGk-tfZAk-5dfcjtwF81C94cACtTfD0hO_Zlwq4ORUVTSomB41-nOQ6jhEi8SNS70Zz22xFJBcpLuWV97YcOrt9-UurikzNvlOqzCtG9R4p8OouqPvzxA1x93DM9zYgf1u60hJfFmIPD8aVfamRXjYx4fjTLJORKd8vpzyg-6zjPt0Gr99dhkciURGhj2LjnIxbnl3QDhFyl0gVp27I2CG_Q1YZdg68_L5zqhwdIHEWbiy2wr3Eqh5EAYy5KslR2pDjbISgvGKRqJCEYO4ZhayxTzoNaEkBZoHpP29ATyi7lvDk15RP-A_1yomqS9pM4q4-897Xdctl-qHSBQ=w342-h600-no)
+![Storyboard9](https://78.media.tumblr.com/714adf3c3e08c1b331f7849c27418b4d/tumblr_oxsu4ti8YH1ri8iwoo2_400.png)
 
 When we click this Event, we can see that all of the details that we put in to the Event were saved. Congratulations, you successfully added an Event to a Habit!
 
