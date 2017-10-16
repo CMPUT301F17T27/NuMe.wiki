@@ -6,6 +6,10 @@
    precondition:         user knows the habit’s title, reason, date to start and schedules (to practice the habit)<br>
    postcondition:        on success, user’s input will be stored in elasticsearch database<br>
 
+   Basic flow:<br> 
+   1. User creates a new habit with title, reason, date, schedule.
+   2. System stores the habit.<br>
+
 
 
 2. EditHabit<br>
@@ -15,6 +19,11 @@
    precondition:         user knows what habit to edit and what want to edit<br>
    postcondition:        after on success, the data of the habit on elasticsearch will be updated<br>
 
+   Basic flow:
+   1. User pick a habit.
+   2. User edits title, reason, date and schedules of the habit.
+   3. System updates the data of the habit.<br>
+
 
 3. DeleteHabit<br>
    participating actor:  user/participant <br>
@@ -23,6 +32,10 @@
    precondition:         user knows what habit want to delete<br>
    postcondition:        after successfully delete, the record of the habit will be removed in elasticsearch<br>
 
+    Basic flow:
+    1. User open a habit.
+    2. User deletes the habit.
+    3. System delete the habit from the database.
 
 
 4. ViewHabit<br>
@@ -32,6 +45,10 @@
    trigger:              landing page; user click the single habit (on list)<br>
    precondition:         user will see the today’s habit as landing page <br>
    postcondition:        the activity change to detailed mode with correct selection <br>
+
+    Basic flow:
+    1. User open a habit.
+    2. System shows detailed information about the habit.
 
 
 5. AddEvent
@@ -51,6 +68,7 @@
 <br>Qualities: 
 <br>* Comment no longer than 20 characters
 <br>* Photo can not exceed 65536 bytes
+  
 
 6. EditEvent
 <br>Actors: User
@@ -103,6 +121,11 @@
 <br>Qualities:
 <br>*Be uniquely identifiable
 
+    Basic flow:
+    1. User opens profile settings.
+    2. User changes profile information.
+    3. System stores changes in the database.
+
 10. ViewHabitHistory
 <br>Actors: User
 <br>Goal: Get a rundown of your past habits
@@ -113,6 +136,11 @@
 <br>*Option to sort by habit type
 <br>*Search for habits whose comment contains a given word
 
+    Basic flow:
+    1. User opens profile.
+    2. System shows a list of habits.
+
+
 11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)
 <br>Actor: User
 <br>Goal: See the habits of all the people you are following
@@ -121,6 +149,11 @@
 <br>Post-condition: They have seen the habits of who they are following
 <br>Qualities:
 <br>*View the habits of who you're following, not just who you've requested to follow
+
+    Basic flow:
+    1.User opens the main page.
+    2. System shows a list of habits of people user is following.
+
 
 12. FollowUser
 <br>Actor: User
@@ -131,12 +164,23 @@
 <br>Qualities:
 <br>*Not allow requests after 1 has been declined. To prevent spam
 
+    Basic flow:
+    1.User goes to other user's profile.
+    2.User sends the following request.
+    3. System sends the request to the user. 
+
 13. AcceptFollowee
 <br>Actor: User
 <br>Goal: Accept/Reject a follow request
 <br>Trigger: In the user's notification of the request
 <br>Precondition: There was a request in  the first place
 <br>Post-condition: The request has either been accepted or rejected
+
+    Basic flow:
+    1. System shows a notification of follow request to the user.
+    2. User opens the notification.
+    3. User accepts the request.
+    4. System stores the data in the database.
 
 14. ViewMap
 <br>Actor: User
@@ -147,3 +191,9 @@
 <br>Qualities:
 <br>*See a map of habits from my filtered habit history list
 <br>*Highlight habit events for my followers who are within 5km
+
+    Basic flow:
+    1. User opens profile.
+    2. Systems shows the profile.
+    3. User opens the map of habits.
+    4. System shows the map with locations of habits.
