@@ -260,4 +260,5 @@
     2. Systems shows the profile.
     3. User opens the map of habits.
     4. User Selects Following Habits 
-    5. System shows the map with locations of people your follwoing habits.
+    5. System shows the map with locations of people your following habits.
+    6. User has optional to highlight habits within 5k
