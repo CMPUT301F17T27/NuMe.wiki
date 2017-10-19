@@ -13,10 +13,8 @@
    Exception:<br>
    1.1 User Enters Title longer than 20 chars<br>
    1.1.1 Prompt for smaller title<br>
-
    1.2 User Enters reason longer than 30 chars<br>
    1.2.1 Prompts for smaller reason<br>
-
    2. Network Connection is lost<br>
    2.1 Habit is Stored locally<br>
    2.2 When connection is restored Habit is synced <br> 
@@ -30,16 +28,19 @@
    precondition:         user knows what habit to edit and what want to edit<br>
    postcondition:        after on success, the data of the habit will be updated<br>
 
-   Basic flow:
-   1. User selects a habit.
-   2. User edits title, reason, date and schedules of the habit.
+   Basic flow:<br>
+   1. User selects a habit.<br>
+   2. User edits title, reason, date and schedules of the habit.<br>
    3. Habit is updated.<br>
 
    Exception:<br>
-   1. 1.1 User Enters Title longer than 20 chars
-   1. 1.2 Prompt for smaller title
-   1. 2.1 User Enters reason longer than 30 chars
-   1. 2.2 Prompts for smaller reason
+   1.1 User Enters Title longer than 20 chars<br>
+   1.1.1 Prompt for smaller title<br>
+   1.2 User Enters reason longer than 30 chars<br>
+   1.2.1 Prompts for smaller reason<br>
+   2. Network Connection is lost<br>
+   2.1 Habit is Stored locally<br>
+   2.2 When connection is restored Habit is synced <br> 
 
 
 3. DeleteHabit<br>
