@@ -4,13 +4,16 @@
    goal:                 user add new habit with brief title, reason, date to start, schedules<br>
    trigger:              user click the add habit button (on the side bar)<br>
    precondition:         user knows the habit’s title, reason, date to start and schedules (to practice the habit)<br>
-   postcondition:        on success, user’s input will be stored in elasticsearch database<br>
+   postcondition:        on success, user’s input will be stored <br>
 
    Basic flow:<br> 
    1. User creates a new habit with title, reason, date, schedule.
    2. System stores the habit.<br>
    Exception:<br>
-   1. @1
+   1. 1.1 User Enters Title longer than 20 chars
+   1. 1.2 Prompt for smaller title
+   1. 2.1 User Enters reason longer than 30 chars
+   1. 2.2 Prompts for smaller reason
 
 
 
@@ -19,12 +22,17 @@
    goal:                 user want to edit the title, reason, date to start, and schedules<br>
    trigger:              user click the edit button to enable the editText file<br>
    precondition:         user knows what habit to edit and what want to edit<br>
-   postcondition:        after on success, the data of the habit on elasticsearch will be updated<br>
+   postcondition:        after on success, the data of the habit will be updated<br>
 
    Basic flow:
    1. User selects a habit.
    2. User edits title, reason, date and schedules of the habit.
-   3. System updates the data of the habit.<br>
+   3. Habit is updated.<br>
+   Exception:<br>
+   1. 1.1 User Enters Title longer than 20 chars
+   1. 1.2 Prompt for smaller title
+   1. 2.1 User Enters reason longer than 30 chars
+   1. 2.2 Prompts for smaller reason
 
 
 3. DeleteHabit<br>
