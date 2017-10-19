@@ -7,7 +7,7 @@
    postcondition:        on success, user’s input will be stored <br>
 
    Basic flow:<br> 
-   1 - User creates a new habit with title, reason, date, schedule.<br>
+   1 - User creates a new habit with title, reason, date to start, schedule.<br>
    2 - System stores the habit.<br>
 
    Exception:<br>
@@ -31,7 +31,7 @@
    Basic flow:<br>
    1 - User selects a habit.<br>
    2 - User edits title, reason, date and schedules of the habit.<br>
-   3 - Habit is updated.<br>
+   3 - Commits changes to Habit.<br>
 
    Exception:<br>
    2.1 User Enters Title longer than 20 chars<br>
@@ -64,13 +64,13 @@
    participating actor:  user/participant <br>
    goal:                 user want to view what habit need to be done today, and the habit with detailed 
                          information<br>
-   trigger:              landing page; user click the single habit (on list)<br>
-   precondition:         user will see the today’s habit as landing page <br>
-   postcondition:        the activity change to detailed mode with correct selection <br>
+   trigger:              User selects a habit <br>
+   precondition:         User has pre-existing habit <br>
+   postcondition:        Displays detailed information about the habit.<br>
 
     Basic flow:<br>
     1 - User open a habit.<br>
-    2 - System shows detailed information about the habit.<br>
+    2 - Displays detailed information about the habit.<br>
 
 
 5. AddEvent<br>
@@ -145,12 +145,16 @@
    Qualities:<br>
    *ALL available details of the habit can be seen<br>
 
+   Basic Flow:<br>
+   1 - User Opens an Event<br>
+   2 - System displays Event info<br>
+
 9. EditProfile<br>
    Actors: User<br>
    Goal: Edit your profile<br>
-   Trigger: Sees profile<br>
-   Precondition: You have a NuMe account<br>
-   Post-condition: The user is satisfied with their profile<br>
+   Trigger: Selects profile settings<br>
+   Precondition: You have an existing account and logged in<br>
+   Post-condition: Commits updated Profile info<br>
    Qualities:<br>
    *Be uniquely identifiable<br>
 
@@ -158,6 +162,11 @@
    1 - User opens profile settings.<br>
    2 - User changes profile information.<br>
    3 - System stores changes in the database.<br>
+
+   Exception:<br>
+   3. Network Connection is lost<br>
+   3.1 Habit deletion is stored locally<br>
+   3.2 When connection is restored, Habit record is removed<br> 
 
 10. ViewHabitHistory<br>
    Actors: User<br>
@@ -178,10 +187,10 @@
 
 11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)<br>
     Actor: User<br>
-    Goal: See the habits of all the people you are following<br>
-    Trigger: On their main page/feed<br>
-    Precondition: They are following someone and that person has accepted<br>
-    Post-condition: They have seen the habits of who they are following<br>
+    Goal: See the habits and events of all the people you are following<br>
+    Trigger: On their main page/feed (~expand~)<br>
+    Precondition: User is following someone and that person has accepted<br>
+    Post-condition: They have seen the habits and events of who they are following<br>
     Qualities:<br>
     *View the habits of who you're following, not just who you've requested to follow<br>
 
@@ -193,7 +202,7 @@
 12. FollowUser<br>
     Actor: User<br>
     Goal: Send a follow request to a given user<br>
-    Trigger: On the user's profile<br>
+    Trigger: On the user's profile (~expand~)<br>
     Precondition: They are on the profile page of who they want to follow<br>
     Post-condition: They request appears somewhere for the target user<br>
     Qualities:<br>
@@ -204,7 +213,7 @@
     2 - User sends the following request.<br>
     3 - System sends the request to the user.<br>
  
-13. AcceptFollowee<br>
+13. AcceptFollower<br>
     Actor: User<br>
     Goal: Accept/Reject a follow request<br>
     Trigger: In the user's notification of the request<br>
@@ -214,8 +223,13 @@
     Basic flow:<br>
     1 - System shows a notification of follow request to the user.<br>
     2 - User opens the notification.<br>
-    3 - User accepts the request.<br>
+    3 - User accepts or rejects the request.<br>
     4 - System stores the data in the database.<br>
+
+    Exception:<br>
+    4. Network Connection is lost<br>
+    4.1 Follower decision is stored locally<br>
+    4.2 When connection is restored, Follower decision is synced<br> 
 
 14. YourHabitsMap (Uses same map as )<br>
     Actor: User<br>
