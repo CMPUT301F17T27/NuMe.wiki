@@ -7,8 +7,8 @@
    postcondition:        on success, user’s input will be stored <br>
 
    Basic flow:<br> 
-   1: User creates a new habit with title, reason, date, schedule.<br>
-   2: System stores the habit.<br>
+   1 - User creates a new habit with title, reason, date, schedule.<br>
+   2 - System stores the habit.<br>
 
    Exception:<br>
    1.1 User Enters Title longer than 20 chars<br>
@@ -51,9 +51,9 @@
    postcondition:        after successfully delete, the record of the habit will be removed in elasticsearch<br>
 
     Basic flow:
-    1. User open a habit.
-    2. User deletes the habit.
-    3. System delete the habit from the database.
+    1 - User open a habit.
+    2 -  User deletes the habit.
+    3 - System delete the habit from the database.
 
 
 4. ViewHabit<br>
@@ -65,8 +65,8 @@
    postcondition:        the activity change to detailed mode with correct selection <br>
 
     Basic flow:
-    1. User open a habit.
-    2. System shows detailed information about the habit.
+    1 - User open a habit.
+    2 - System shows detailed information about the habit.
 
 
 5. AddEvent
@@ -74,13 +74,14 @@
 <br>Goal: Adds an Event
 <br>Trigger: Completing a Planned Habit
 <br>Precondition: There is an existing Habit 
-<br>Post-condition: On completion, creates an Event 
-<br>Basic Flow: 
-<br>1. User Opens a Habit
-<br>2. Habit is marked as complete
-<br>3. User has option to add comments and photo and location
-<br>4. Save Habit
-<br>Exceptions: 
+<br>Post-condition: On completion, creates an Event <br>
+Basic Flow: 
+1 - User Opens a Habit
+2 - Habit is marked as complete
+3 - User has option to add comments and photo and location
+4 - Save Habit
+
+Exceptions: 
 <br>* Comment is too long, Truncate comment
 <br>* Picture is too large, error when uploading 
 <br>Qualities: 
