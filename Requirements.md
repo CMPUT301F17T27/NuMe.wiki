@@ -9,6 +9,8 @@
    Basic flow:<br> 
    1. User creates a new habit with title, reason, date, schedule.
    2. System stores the habit.<br>
+   Exception:<br>
+   1. @1
 
 
 
@@ -20,7 +22,7 @@
    postcondition:        after on success, the data of the habit on elasticsearch will be updated<br>
 
    Basic flow:
-   1. User pick a habit.
+   1. User selects a habit.
    2. User edits title, reason, date and schedules of the habit.
    3. System updates the data of the habit.<br>
 
