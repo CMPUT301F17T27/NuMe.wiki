@@ -50,10 +50,10 @@
    precondition:         user knows what habit want to delete<br>
    postcondition:        after successfully delete, the record of the habit will be removed in elasticsearch<br>
 
-    Basic flow:
-    1 - User open a habit.
-    2 -  User deletes the habit.
-    3 - System delete the habit from the database.
+    Basic flow:<br>
+    1 - User open a habit.<br>
+    2 -  User deletes the habit.<br>
+    3 - System delete the habit from the database.<br>
 
 
 4. ViewHabit<br>
@@ -64,9 +64,9 @@
    precondition:         user will see the today’s habit as landing page <br>
    postcondition:        the activity change to detailed mode with correct selection <br>
 
-    Basic flow:
-    1 - User open a habit.
-    2 - System shows detailed information about the habit.
+    Basic flow:<br>
+    1 - User open a habit.<br>
+    2 - System shows detailed information about the habit.<br>
 
 
 5. AddEvent
@@ -75,11 +75,12 @@
 <br>Trigger: Completing a Planned Habit
 <br>Precondition: There is an existing Habit 
 <br>Post-condition: On completion, creates an Event <br>
-Basic Flow: 
-1 - User Opens a Habit
-2 - Habit is marked as complete
-3 - User has option to add comments and photo and location
-4 - Save Habit
+
+Basic Flow: <br>
+1 - User Opens a Habit<br>
+2 - Habit is marked as complete<br>
+3 - User has option to add comments and photo and location<br>
+4 - Save Habit<br>
 
 Exceptions: 
 <br>* Comment is too long, Truncate comment
@@ -95,11 +96,13 @@ Exceptions:
 <br>Trigger: Opening an Event
 <br>Precondition: There is an existing Event
 <br>Post-condition: Commits changes to Event
+
 <br>Basic Flow:
 <br>* User Opens an Event
 <br>* System displays Event info
 <br>* User may edit the Event Fields
 <br>* User Saves Changes to Event
+
 <br>Exceptions:
 <br>* Comment is too long, Truncate comment
 <br>* Picture is too large, error when uploading 
@@ -113,10 +116,12 @@ Exceptions:
 <br>Trigger: Opens Event
 <br>Precondition: There is an existing Event
 <br>Post-condition: The selected Event is deleted
+
 <br>Basic Flow:
 <br>* User Opens an Event
 <br>* User Selects Deletion Option
 <br>* Record is Deleted
+
 <br>Exceptions:
 <br>*
 <br>Qualities: 
