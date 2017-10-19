@@ -113,7 +113,7 @@
 <br>Exceptions:
 <br>*
 <br>Qualities: 
-<br>*
+<br>If off line 
 
 8. ViewEvent
 <br>Actors: User
@@ -209,3 +209,34 @@
     2. Systems shows the profile.
     3. User opens the map of habits.
     4. System shows the map with locations of habits.
+
+15. ViewStats
+<br>Actor: User
+<br>Goal: To see Habit Statistics 
+<br>Trigger: User Opens Stats on specific habit
+<br>Precondition: Habit is pre-existing
+<br>Post-condition: Stats are shown to User
+
+    Basic flow:
+    1. User opens a habit.
+    2. User opens veiwStats.
+    3. displays stats for selected Habit
+
+16. CreateAccount
+<br>Actor: User
+<br>Goal: Creates an Account
+<br>Trigger: User selects CreateAccount
+<br>Precondition: 
+<br>Post-condition: Account is created
+
+    Basic flow:
+    1. User selects CreateAccount
+    2. User enters Username, Password and Real name
+    3. User selects save
+    4. Account is Created
+
+   Exception:<br>
+   2. 1.1 User Enters empty fields 
+   2. 1.2 Prompts for man
+   2. 2.1 User Enters reason longer than 30 chars
+   2. 2.2 Prompts for smaller reason
