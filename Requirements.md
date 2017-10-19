@@ -165,7 +165,7 @@
    Trigger: Opens profile<br>
    Precondition:(none, can view with no habits)<br>
    PostCondition: Display past Habits in reverse Chronological order<br>  
-   Qualities:<br>
+  Qualities:<br>
    *Sorted newest first<br>
    *Option to sort by habit type<br>
    *Search for habits whose comment contains a given word<br>
