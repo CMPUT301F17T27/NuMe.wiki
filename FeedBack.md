@@ -1,26 +1,26 @@
 Requirements Specification: Satisfactory 1/3
-UC 2: 
-Did not cover US 01.06.01
-System only updates the data of the habit.
-UC4: what is landing page
-UC5, UC6, UC7:
-Format of Basic Flow and Exceptions not be fixed 
-Other:  
-What will happen if user have network connection but editing/delete request failed?
-Missing Network Error Exceptions for most of networking related user cases
-Missing US01.08.01
-Missing US03.01.01, what’s plan on make sure user  is  “uniquely identifiable” ?
-Missing US06.01.01,  US06.02.01, US06.03.01, US06.04.01
-Missing US07.01.01
-Missing User case for user login
+* UC 2: 
+* * Did not cover US 01.06.01
+* * System only updates the data of the habit.
+* UC4: what is landing page
+* UC5, UC6, UC7:
+* * Format of Basic Flow and Exceptions not be fixed 
+* Other:  
+* * What will happen if user have network connection but editing/delete request failed?
+* * Missing Network Error Exceptions for most of networking related user cases
+* * Missing US01.08.01
+* * Missing US03.01.01, what’s plan on make sure user  is  “uniquely identifiable” ?
+* * Missing US06.01.01,  US06.02.01, US06.03.01, US06.04.01
+* * Missing US07.01.01
+* * Missing User case for user login
 
 UI MockUp and Storyboard: Good 2
-Missing Landing Page/Login screen
-Missing create account screen
+* Missing Landing Page/Login screen
+* Missing create account screen
 
 Release Planning: Good 0
 
 Glossary and Information Source: Good
-Missing Definition of  landing page
+* Missing Definition of  landing page
 
 Tool Practices:Excellent 0
