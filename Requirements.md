@@ -136,165 +136,165 @@
    3.1 Habit deletion is stored locally<br>
    3.2 When connection is restored, Habit record is removed<br> 
 
-8. ViewEvent
-<br>Actors: User
-<br>Goal: View an existing event
-<br>Trigger: Opens Habit
-<br>Precondition: There's an existing event.
-<br>Post-condition: The user has viewed the event
-<br>Qualities:
-<br>*ALL available details of the habit can be seen
+8. ViewEvent<br>
+   Actors: User<br>
+   Goal: View an existing event<br>
+   Trigger: Opens Habit<br>
+   Precondition: There's an existing event.<br>
+   Post-condition: The user has viewed the event<br>
+   Qualities:<br>
+   *ALL available details of the habit can be seen<br>
 
-9. EditProfile
-<br>Actors: User
-<br>Goal: Edit your profile
-<br>Trigger: Sees profile
-<br>Precondition: You have a NuMe account
-<br>Post-condition: The user is satisfied with their profile
-<br>Qualities:
-<br>*Be uniquely identifiable
+9. EditProfile<br>
+   Actors: User<br>
+   Goal: Edit your profile<br>
+   Trigger: Sees profile<br>
+   Precondition: You have a NuMe account<br>
+   Post-condition: The user is satisfied with their profile<br>
+   Qualities:<br>
+   *Be uniquely identifiable<br>
 
-    Basic flow:
-    1. User opens profile settings.
-    2. User changes profile information.
-    3. System stores changes in the database.
+   Basic flow:<br>
+   1 - User opens profile settings.<br>
+   2 - User changes profile information.<br>
+   3 - System stores changes in the database.<br>
 
-10. ViewHabitHistory
-<br>Actors: User
-<br>Goal: Get a rundown of your past habits
-<br>Trigger: Opens profile
-<br>Precondition:(none, can view with no habits)
-<br>PostCondition: Display past Habits in reverse Chronological order  
-<br>Qualities:
-<br>*Sorted newest first
-<br>*Option to sort by habit type
-<br>*Search for habits whose comment contains a given word
+10. ViewHabitHistory<br>
+   Actors: User<br>
+   Goal: Get a rundown of your past habits<br>
+   Trigger: Opens profile<br>
+   Precondition:(none, can view with no habits)<br>
+   PostCondition: Display past Habits in reverse Chronological order<br>  
+   Qualities:<br>
+   *Sorted newest first<br>
+   *Option to sort by habit type<br>
+   *Search for habits whose comment contains a given word<br>
 
-    Basic flow:
-    1. User opens profile.
-    2. User has option to filter based on criteria 
-    2. System shows a list of habits.
-
-
-11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)
-<br>Actor: User
-<br>Goal: See the habits of all the people you are following
-<br>Trigger: On their main page/feed
-<br>Precondition: They are following someone and that person has accepted
-<br>Post-condition: They have seen the habits of who they are following
-<br>Qualities:
-<br>*View the habits of who you're following, not just who you've requested to follow
-
-    Basic flow:
-    1.User opens the main page.
-    2. System shows a list of habits of people user is following.
+   Basic flow:<br>
+   1 - User opens profile.<br>
+   2 - User has option to filter based on criteria<br> 
+   3 - System shows a list of habits.<br>
 
 
-12. FollowUser
-<br>Actor: User
-<br>Goal: Send a follow request to a given user
-<br>Trigger: On the user's profile
-<br>Precondition: They are on the profile page of who they want to follow
-<br>Post-condition: They request appears somewhere for the target user
-<br>Qualities:
-<br>*Not allow requests after 1 has been declined. To prevent spam
+11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)<br>
+   Actor: User<br>
+   Goal: See the habits of all the people you are following<br>
+   Trigger: On their main page/feed<br>
+   Precondition: They are following someone and that person has accepted<br>
+   Post-condition: They have seen the habits of who they are following<br>
+   Qualities:<br>
+   *View the habits of who you're following, not just who you've requested to follow<br>
 
-    Basic flow:
-    1.User goes to other user's profile.
-    2.User sends the following request.
-    3. System sends the request to the user. 
+   Basic flow:<br>
+   1 - User opens the main page.<br>
+   2 - System shows a list of habits of people user is following.<br>
 
-13. AcceptFollowee
-<br>Actor: User
-<br>Goal: Accept/Reject a follow request
-<br>Trigger: In the user's notification of the request
-<br>Precondition: There was a request in  the first place
-<br>Post-condition: The request has either been accepted or rejected
 
-    Basic flow:
-    1. System shows a notification of follow request to the user.
-    2. User opens the notification.
-    3. User accepts the request.
-    4. System stores the data in the database.
+12. FollowUser<br>
+   Actor: User<br>
+   Goal: Send a follow request to a given user<br>
+   Trigger: On the user's profile<br>
+   Precondition: They are on the profile page of who they want to follow<br>
+   Post-condition: They request appears somewhere for the target user<br>
+   Qualities:<br>
+   *Not allow requests after 1 has been declined. To prevent spam<br>
 
-14. YourHabitsMap (Uses same map as )
-<br>Actor: User
-<br>Goal: See the location of your habits
-<br>Trigger: User selects Show Habit Locations
-<br>Precondition: (none, you can still view the map with no habits)
-<br>Post-condition: You have viewed the location of the habits.
-<br>Qualities:
+   Basic flow:<br>
+   1 - User goes to other user's profile.<br>
+   2 - User sends the following request.<br>
+   3 - System sends the request to the user.<br>
 
-    Basic flow:
-    1. User opens profile.
-    2. Systems shows the profile.
-    3. User opens the map of habits.
-    4. User Selects View Own Habits 
-    5. System shows the map with locations of habits based on Habit History.
-    6. User has optional to highlight habits within 5km
+13. AcceptFollowee<br>
+   Actor: User<br>
+   Goal: Accept/Reject a follow request<br>
+   Trigger: In the user's notification of the request<br>
+   Precondition: There was a request in  the first place<br>
+   Post-condition: The request has either been accepted or rejected<br>
 
-15. ViewStats
-<br>Actor: User
-<br>Goal: To see Habit Statistics 
-<br>Trigger: User Opens Stats on specific habit
-<br>Precondition: Habit is pre-existing
-<br>Post-condition: Stats are shown to User
+   Basic flow:<br>
+   1 - System shows a notification of follow request to the user.<br>
+   2 - User opens the notification.<br>
+   3 - User accepts the request.<br>
+   4 - System stores the data in the database.<br>
 
-    Basic flow:
-    1. User opens a habit.
-    2. User opens veiwStats.
-    3. displays stats for selected Habit
+14. YourHabitsMap (Uses same map as )<br>
+   Actor: User<br>
+   Goal: See the location of your habits<br>
+   Trigger: User selects Show Habit Locations<br>
+   Precondition: (none, you can still view the map with no habits)<br>
+   Post-condition: You have viewed the location of the habits.<br>
+   Qualities:<br>
 
-16. CreateAccount
-<br>Actor: User
-<br>Goal: Creates an Account
-<br>Trigger: User selects Create Account
-<br>Precondition: 
-<br>Post-condition: Account is created
+   Basic flow:<br>
+   1 - User opens profile.<br>
+   2 - Systems shows the profile.<br>
+   3 - User opens the map of habits.<br>
+   4 - User Selects View Own Habits <br>
+   5 - System shows the map with locations of habits based on Habit History.<br>
+   6 - User has optional to highlight habits within 5km<br>
 
-    Basic flow:
-    1. User selects CreateAccount
-    2. User enters Username, Password and Real name
-    3. User selects save
-    4. Account is Created
+15. ViewStats<br>
+   Actor: User<br>
+   Goal: To see Habit Statistics <br>
+   Trigger: User Opens Stats on specific habit<br>
+   Precondition: Habit is pre-existing<br>
+   Post-condition: Stats are shown to User<br>
+
+   Basic flow:<br>
+   1 - User opens a habit.<br>
+   2 - User opens veiwStats.<br>
+   3 - displays stats for selected Habit<br>
+
+16. CreateAccount<br>
+   Actor: User<br>
+   Goal: Creates an Account<br>
+   Trigger: User selects Create Account<br>
+   Precondition: <br>
+   Post-condition: Account is created<br>
+
+   Basic flow:<br>
+   1 - User selects CreateAccount<br>
+   2 - User enters Username, Password and Real name<br>
+   3 - User selects save<br>
+   4 - Account is Created<br>
 
    Exception:<br>
-   2.1 User Enters empty fields 
-   2.1.1 Prompts for mandatory fields
-   2.2 User Enters taken Username
-   2.2.1 Prompts for smaller reason
+   2.1 User Enters empty fields <br>
+   2.1.1 Prompts for mandatory fields<br>
+   2.2 User Enters taken Username<br>
+   2.2.1 Prompts for smaller reason<br>
 
-17. FollowingHabitsMap
-<br>Actor: User
-<br>Goal: See the location of habits from people you're following
-<br>Trigger: User selects Show Habit Locations
-<br>Precondition: You are following Users
-<br>Post-condition: You have the locations of the habits from people you're following.
-<br>Qualities:
-<br>*Highlight habit events for my followers who are within 5km
+17. FollowingHabitsMap<br>
+   Actor: User<br>
+   Goal: See the location of habits from people you're following<br>
+   Trigger: User selects Show Habit Locations<br>
+   Precondition: You are following Users<br>
+   Post-condition: You have the locations of the habits from people you're following.<br>
+   Qualities:<br>
+   *Highlight habit events for my followers who are within 5km<br>
 
-    Basic flow:
-    1. User opens profile.
-    2. Systems shows the profile.
-    3. User opens the map of habits.
-    4. User Selects Following Habits 
-    5. System shows the map with locations of people your following habits.
-    6. User has optional to highlight habits within 5k
+   Basic flow:<br>
+   1 - User opens profile.<br>
+   2 - Systems shows the profile.<br>
+   3 - User opens the map of habits.<br>
+   4 - User Selects Following Habits <br>
+   5 - System shows the map with locations of people your following habits.<br>
+   6 - User has optional to highlight habits within 5km<br>
 
 17. UserLogin
-<br>Actor: User
-<br>Goal: User Logins into their Profile
-<br>Trigger: User selects login
-<br>Precondition: You have an account
-<br>Post-condition: You are login into your profile.
-<br>Qualities:
-<br>
+   Actor: User
+   Goal: User Logins into their Profile
+   Trigger: User selects login
+   Precondition: You have an account
+   Post-condition: You are login into your profile.
+   Qualities:
+ 
 
-    Basic flow:
-    1. User selects Login
-    2. User enters account info
-    3. User submits info
-    4. User is logged in 
+   Basic flow:
+   1. User selects Login
+   2. User enters account info
+   3. User submits info
+   4. User is logged in 
 
    Exception:<br>
    3 User submits incorrect info
