@@ -11,10 +11,13 @@
    2. System stores the habit.<br>
 
    Exception:<br>
-   1.1.1 User Enters Title longer than 20 chars
-   1.1.2 Prompt for smaller title
-   1.2.1 User Enters reason longer than 30 chars
-   1.2.2 Prompts for smaller reason
+   1.1 User Enters Title longer than 20 chars
+   1.1.1 Prompt for smaller title
+   1.2 User Enters reason longer than 30 chars
+   1.2.1 Prompts for smaller reason
+   2. Network Connection is lost
+   2.1 Habit is Stored locally
+   2.2 When connection is restored Habit is synced  
 
 
 
@@ -70,10 +73,10 @@
 <br>Precondition: There is an existing Habit 
 <br>Post-condition: On completion, creates an Event 
 <br>Basic Flow: 
-<br>* User Opens a Habit
-<br>* Habit is marked as complete
-<br>* User has option to add comments and photo
-<br>* Save Habit
+<br>1. User Opens a Habit
+<br>2. Habit is marked as complete
+<br>3. User has option to add comments and photo and location
+<br>4. Save Habit
 <br>Exceptions: 
 <br>* Comment is too long, Truncate comment
 <br>* Picture is too large, error when uploading 
@@ -143,6 +146,7 @@
 <br>Goal: Get a rundown of your past habits
 <br>Trigger: Opens profile
 <br>Precondition:(none, can view with no habits)
+<br>PostCondition: Display past Habits in reverse Chronological order  
 <br>Qualities:
 <br>*Sorted newest first
 <br>*Option to sort by habit type
@@ -150,6 +154,7 @@
 
     Basic flow:
     1. User opens profile.
+    2. User has option to filter based on criteria 
     2. System shows a list of habits.
 
 
@@ -194,21 +199,21 @@
     3. User accepts the request.
     4. System stores the data in the database.
 
-14. ViewMap
+14. YourHabitsMap (Uses same map as )
 <br>Actor: User
-<br>Goal: See the location of your habits and the habits of who you're following
-<br>Trigger: On the your own profile
+<br>Goal: See the location of your habits
+<br>Trigger: User selects Show Habit Locations
 <br>Precondition: (none, you can still view the map with no habits)
 <br>Post-condition: You have viewed the location of the habits.
 <br>Qualities:
-<br>*See a map of habits from my filtered habit history list
-<br>*Highlight habit events for my followers who are within 5km
 
     Basic flow:
     1. User opens profile.
     2. Systems shows the profile.
     3. User opens the map of habits.
-    4. System shows the map with locations of habits.
+    4. User Selects View Own Habits 
+    5. System shows the map with locations of habits based on Habit History.
+    6. User has optional to highlight habits within 5km
 
 15. ViewStats
 <br>Actor: User
@@ -225,7 +230,7 @@
 16. CreateAccount
 <br>Actor: User
 <br>Goal: Creates an Account
-<br>Trigger: User selects CreateAccount
+<br>Trigger: User selects Create Account
 <br>Precondition: 
 <br>Post-condition: Account is created
 
@@ -236,7 +241,23 @@
     4. Account is Created
 
    Exception:<br>
-   2. 1.1 User Enters empty fields 
-   2. 1.2 Prompts for man
-   2. 2.1 User Enters reason longer than 30 chars
-   2. 2.2 Prompts for smaller reason
+   2.1 User Enters empty fields 
+   2.1.1 Prompts for mandatory fields
+   2.2 User Enters taken Username
+   2.2.1 Prompts for smaller reason
+
+17. FollowingHabitsMap
+<br>Actor: User
+<br>Goal: See the location of habits from people you're following
+<br>Trigger: User selects Show Habit Locations
+<br>Precondition: You are following Users
+<br>Post-condition: You have the locations of the habits from people you're following.
+<br>Qualities:
+<br>*Highlight habit events for my followers who are within 5km
+
+    Basic flow:
+    1. User opens profile.
+    2. Systems shows the profile.
+    3. User opens the map of habits.
+    4. User Selects Following Habits 
+    5. System shows the map with locations of people your follwoing habits.
