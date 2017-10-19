@@ -262,3 +262,22 @@
     4. User Selects Following Habits 
     5. System shows the map with locations of people your following habits.
     6. User has optional to highlight habits within 5k
+
+17. UserLogin
+<br>Actor: User
+<br>Goal: User Logins into their Profile
+<br>Trigger: User selects login
+<br>Precondition: You have an account
+<br>Post-condition: You are login into your profile.
+<br>Qualities:
+<br>
+
+    Basic flow:
+    1. User selects Login
+    2. User enters account info
+    3. User submits info
+    4. User is logged in 
+
+   Exception:<br>
+   3 User submits incorrect info
+   3.1 Prompts user to re-enter info
