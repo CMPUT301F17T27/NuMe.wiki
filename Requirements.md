@@ -11,10 +11,10 @@
    2. System stores the habit.<br>
 
    Exception:<br>
-   1. 1.1 User Enters Title longer than 20 chars
-   1. 1.2 Prompt for smaller title
-   1. 2.1 User Enters reason longer than 30 chars
-   1. 2.2 Prompts for smaller reason
+   1.1.1 User Enters Title longer than 20 chars
+   1.1.2 Prompt for smaller title
+   1.2.1 User Enters reason longer than 30 chars
+   1.2.2 Prompts for smaller reason
 
 
 
