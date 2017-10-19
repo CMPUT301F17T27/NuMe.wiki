@@ -164,16 +164,16 @@
    Goal: Get a rundown of your past habits<br>
    Trigger: Opens profile<br>
    Precondition:(none, can view with no habits)<br>
-   PostCondition: Display past Habits in reverse Chronological order 
-   Qualities:<br>
-   *Sorted newest first<br>
-   *Option to sort by habit type<br>
-   *Search for habits whose comment contains a given word<br>
+   PostCondition: Display past Habits in reverse Chronological order<br>
+    Qualities:<br>
+    *Sorted newest first<br>
+    *Option to sort by habit type<br>
+    *Search for habits whose comment contains a given word<br>
 
-   Basic flow:<br>
-   1 - User opens profile.<br>
-   2 - User has option to filter based on criteria<br> 
-   3 - System shows a list of habits.<br>
+    Basic flow:<br>
+    1 - User opens profile.<br>
+    2 - User has option to filter based on criteria<br> 
+    3 - System shows a list of habits.<br>
 
 
 11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)<br>
