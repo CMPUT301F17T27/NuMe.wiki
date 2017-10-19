@@ -229,7 +229,7 @@
     Exception:<br>
     4. Network Connection is lost<br>
     4.1 Follower decision is stored locally<br>
-    4.2 When connection is restored, Follower decision is synced<br> 
+    4.2 When connection is restored, Follower decision is commited<br> 
 
 14. YourHabitsMap (Uses same map as )<br>
     Actor: User<br>
@@ -246,6 +246,12 @@
     4 - User Selects View Own Habits <br>
     5 - System shows the map with locations of habits based on Habit History.<br>
     6 - User has optional to highlight habits within 5km<br>
+    
+    Exception:<br>
+    3. Network Connection is lost<br>
+    3.1 ?<br>
+    3.2 ?<br>
+
 
 15. ViewStats<br>
     Actor: User<br>
@@ -277,6 +283,9 @@
     2.1.1 Prompts for mandatory fields<br>
     2.2 User Enters taken Username<br>
     2.2.1 Prompts for smaller reason<br>
+    4. Network Connection is lost<br>
+    4.1 Account info is stored locally<br>
+    4.2 When connection is restored, Account info is commited<br> 
 
 17. FollowingHabitsMap<br>
     Actor: User<br>
@@ -295,6 +304,12 @@
     5 - System shows the map with locations of people your following habits.<br>
     6 - User has optional to highlight habits within 5km<br>
 
+    Exception:<br>
+    3. Network Connection is lost<br>
+    3.1 ?<br>
+    3.2 ?<br>
+
+
 17. UserLogin<br>
     Actor: User<br>
     Goal: User Logins into their Profile<br>
@@ -312,3 +327,6 @@
     Exception:<br>
     3 User submits incorrect info<br>
     3.1 Prompts user to re-enter info<br>
+    Exception:<br>
+    4. Network Connection is lost<br>
+    3.1 Prompts User to try again at later time<br>
