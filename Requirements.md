@@ -218,84 +218,83 @@
     4 - System stores the data in the database.<br>
 
 14. YourHabitsMap (Uses same map as )<br>
-   Actor: User<br>
-   Goal: See the location of your habits<br>
-   Trigger: User selects Show Habit Locations<br>
-   Precondition: (none, you can still view the map with no habits)<br>
-   Post-condition: You have viewed the location of the habits.<br>
-   Qualities:<br>
+    Actor: User<br>
+    Goal: See the location of your habits<br>
+    Trigger: User selects Show Habit Locations<br>
+    Precondition: (none, you can still view the map with no habits)<br>
+    Post-condition: You have viewed the location of the habits.<br>
+    Qualities:<br>
 
-   Basic flow:<br>
-   1 - User opens profile.<br>
-   2 - Systems shows the profile.<br>
-   3 - User opens the map of habits.<br>
-   4 - User Selects View Own Habits <br>
-   5 - System shows the map with locations of habits based on Habit History.<br>
-   6 - User has optional to highlight habits within 5km<br>
+    Basic flow:<br>
+    1 - User opens profile.<br>
+    2 - Systems shows the profile.<br>
+    3 - User opens the map of habits.<br>
+    4 - User Selects View Own Habits <br>
+    5 - System shows the map with locations of habits based on Habit History.<br>
+    6 - User has optional to highlight habits within 5km<br>
 
 15. ViewStats<br>
-   Actor: User<br>
-   Goal: To see Habit Statistics <br>
-   Trigger: User Opens Stats on specific habit<br>
-   Precondition: Habit is pre-existing<br>
-   Post-condition: Stats are shown to User<br>
+    Actor: User<br>
+    Goal: To see Habit Statistics <br>
+    Trigger: User Opens Stats on specific habit<br>
+    Precondition: Habit is pre-existing<br>
+    Post-condition: Stats are shown to User<br> 
 
-   Basic flow:<br>
-   1 - User opens a habit.<br>
-   2 - User opens veiwStats.<br>
-   3 - displays stats for selected Habit<br>
+    Basic flow:<br>
+    1 - User opens a habit.<br>
+    2 - User opens veiwStats.<br>
+    3 - displays stats for selected Habit<br> 
 
 16. CreateAccount<br>
-   Actor: User<br>
-   Goal: Creates an Account<br>
-   Trigger: User selects Create Account<br>
-   Precondition: <br>
-   Post-condition: Account is created<br>
+    Actor: User<br>
+    Goal: Creates an Account<br>
+    Trigger: User selects Create Account<br>
+    Precondition: <br>
+    Post-condition: Account is created<br>
 
-   Basic flow:<br>
-   1 - User selects CreateAccount<br>
-   2 - User enters Username, Password and Real name<br>
-   3 - User selects save<br>
-   4 - Account is Created<br>
+    Basic flow:<br>
+    1 - User selects CreateAccount<br>
+    2 - User enters Username, Password and Real name<br>
+    3 - User selects save<br>
+    4 - Account is Created<br> 
 
-   Exception:<br>
-   2.1 User Enters empty fields <br>
-   2.1.1 Prompts for mandatory fields<br>
-   2.2 User Enters taken Username<br>
-   2.2.1 Prompts for smaller reason<br>
+    Exception:<br>
+    2.1 User Enters empty fields <br>
+    2.1.1 Prompts for mandatory fields<br>
+    2.2 User Enters taken Username<br>
+    2.2.1 Prompts for smaller reason<br>
 
 17. FollowingHabitsMap<br>
-   Actor: User<br>
-   Goal: See the location of habits from people you're following<br>
-   Trigger: User selects Show Habit Locations<br>
-   Precondition: You are following Users<br>
-   Post-condition: You have the locations of the habits from people you're following.<br>
-   Qualities:<br>
-   *Highlight habit events for my followers who are within 5km<br>
+    Actor: User<br>
+    Goal: See the location of habits from people you're following<br>
+    Trigger: User selects Show Habit Locations<br>
+    Precondition: You are following Users<br>
+    Post-condition: You have the locations of the habits from people you're following.<br>
+    Qualities:<br>
+    *Highlight habit events for my followers who are within 5km<br>
 
-   Basic flow:<br>
-   1 - User opens profile.<br>
-   2 - Systems shows the profile.<br>
-   3 - User opens the map of habits.<br>
-   4 - User Selects Following Habits <br>
-   5 - System shows the map with locations of people your following habits.<br>
-   6 - User has optional to highlight habits within 5km<br>
+    Basic flow:<br>
+    1 - User opens profile.<br>
+    2 - Systems shows the profile.<br>
+    3 - User opens the map of habits.<br>
+    4 - User Selects Following Habits <br>
+    5 - System shows the map with locations of people your following habits.<br>
+    6 - User has optional to highlight habits within 5km<br>
 
-17. UserLogin
-   Actor: User
-   Goal: User Logins into their Profile
-   Trigger: User selects login
-   Precondition: You have an account
-   Post-condition: You are login into your profile.
-   Qualities:
+17. UserLogin<br>
+    Actor: User<br>
+    Goal: User Logins into their Profile<br>
+    Trigger: User selects login<br>
+    Precondition: You have an account<br>
+    Post-condition: You are login into your profile.<br>
+    Qualities:<br>
  
+    Basic flow:<br>
+    1 - User selects Login<br>
+    2 - User enters account info<br>
+    3 - User submits info<br>
+    4 - User is logged in <br>
 
-   Basic flow:
-   1. User selects Login
-   2. User enters account info
-   3. User submits info
-   4. User is logged in 
-
-   Exception:<br>
-   3 User submits incorrect info
-   3.1 Prompts user to re-enter info
+    Exception:<br>
+    3 User submits incorrect info<br>
+    3.1 Prompts user to re-enter info<br>
