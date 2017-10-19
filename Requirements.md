@@ -324,6 +324,5 @@
     Exception:<br>
     3 User submits incorrect info<br>
     3.1 Prompts user to re-enter info<br>
-    Exception:<br>
     4. Network Connection is lost<br>
     3.1 Prompts User to try again at later time<br>
