@@ -29,9 +29,9 @@
    postcondition:        after on success, the data of the habit will be updated<br>
 
    Basic flow:<br>
-   1. User selects a habit.<br>
-   2. User edits title, reason, date and schedules of the habit.<br>
-   3. Habit is updated.<br>
+   1- User selects a habit.<br>
+   2- User edits title, reason, date and schedules of the habit.<br>
+   3- Habit is updated.<br>
 
    Exception:<br>
    1.1 User Enters Title longer than 20 chars<br>
