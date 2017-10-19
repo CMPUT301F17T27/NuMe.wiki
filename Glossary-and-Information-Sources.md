@@ -14,6 +14,9 @@ When a user follows another user, they can see their habits that they are trying
 Followee:
 A followee is someone's follower. A person acquires a followee because it motivates them to do their habit. It motivates them because they don't want to be embarrassed if they don't complete their habit, and they want to feel praised when they stick with their habit. 
 
+Landing Page:
+The page where you will see your profile and all of YOUR habits once you are logged in.
+
 # Information Sources
 Information about reinforcement:
 
