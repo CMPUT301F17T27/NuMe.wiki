@@ -9,6 +9,7 @@
    Basic flow:<br> 
    1. User creates a new habit with title, reason, date, schedule.
    2. System stores the habit.<br>
+
    Exception:<br>
    1. 1.1 User Enters Title longer than 20 chars
    1. 1.2 Prompt for smaller title
@@ -28,6 +29,7 @@
    1. User selects a habit.
    2. User edits title, reason, date and schedules of the habit.
    3. Habit is updated.<br>
+
    Exception:<br>
    1. 1.1 User Enters Title longer than 20 chars
    1. 1.2 Prompt for smaller title
