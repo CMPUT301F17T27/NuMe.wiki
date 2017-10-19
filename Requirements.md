@@ -11,16 +11,13 @@
    2. System stores the habit.<br>
 
    Exception:<br>
-
-   1.1 User Enters Title longer than 20 chars
-   1.1.1 Prompt for smaller title
-
-   1.2 User Enters reason longer than 30 chars
-   1.2.1 Prompts for smaller reason
-
-   2. Network Connection is lost
-   2.1 Habit is Stored locally
-   2.2 When connection is restored Habit is synced  
+   1.1 User Enters Title longer than 20 chars<br>
+   1.1.1 Prompt for smaller title<br>
+   1.2 User Enters reason longer than 30 chars<br>
+   1.2.1 Prompts for smaller reason<br>
+   2. Network Connection is lost<br>
+   2.1 Habit is Stored locally<br>
+   2.2 When connection is restored Habit is synced <br> 
 
 
 
