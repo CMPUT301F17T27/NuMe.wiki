@@ -177,45 +177,45 @@
 
 
 11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)<br>
-   Actor: User<br>
-   Goal: See the habits of all the people you are following<br>
-   Trigger: On their main page/feed<br>
-   Precondition: They are following someone and that person has accepted<br>
-   Post-condition: They have seen the habits of who they are following<br>
-   Qualities:<br>
-   *View the habits of who you're following, not just who you've requested to follow<br>
+    Actor: User<br>
+    Goal: See the habits of all the people you are following<br>
+    Trigger: On their main page/feed<br>
+    Precondition: They are following someone and that person has accepted<br>
+    Post-condition: They have seen the habits of who they are following<br>
+    Qualities:<br>
+    *View the habits of who you're following, not just who you've requested to follow<br>
 
-   Basic flow:<br>
-   1 - User opens the main page.<br>
-   2 - System shows a list of habits of people user is following.<br>
+    Basic flow:<br>
+    1 - User opens the main page.<br>
+    2 - System shows a list of habits of people user is following.<br>
 
 
 12. FollowUser<br>
-   Actor: User<br>
-   Goal: Send a follow request to a given user<br>
-   Trigger: On the user's profile<br>
-   Precondition: They are on the profile page of who they want to follow<br>
-   Post-condition: They request appears somewhere for the target user<br>
-   Qualities:<br>
-   *Not allow requests after 1 has been declined. To prevent spam<br>
+    Actor: User<br>
+    Goal: Send a follow request to a given user<br>
+    Trigger: On the user's profile<br>
+    Precondition: They are on the profile page of who they want to follow<br>
+    Post-condition: They request appears somewhere for the target user<br>
+    Qualities:<br>
+    *Not allow requests after 1 has been declined. To prevent spam<br>
 
-   Basic flow:<br>
-   1 - User goes to other user's profile.<br>
-   2 - User sends the following request.<br>
-   3 - System sends the request to the user.<br>
-
+    Basic flow:<br>
+    1 - User goes to other user's profile.<br>
+    2 - User sends the following request.<br>
+    3 - System sends the request to the user.<br>
+ 
 13. AcceptFollowee<br>
-   Actor: User<br>
-   Goal: Accept/Reject a follow request<br>
-   Trigger: In the user's notification of the request<br>
-   Precondition: There was a request in  the first place<br>
-   Post-condition: The request has either been accepted or rejected<br>
+    Actor: User<br>
+    Goal: Accept/Reject a follow request<br>
+    Trigger: In the user's notification of the request<br>
+    Precondition: There was a request in  the first place<br>
+    Post-condition: The request has either been accepted or rejected<br> 
 
-   Basic flow:<br>
-   1 - System shows a notification of follow request to the user.<br>
-   2 - User opens the notification.<br>
-   3 - User accepts the request.<br>
-   4 - System stores the data in the database.<br>
+    Basic flow:<br>
+    1 - System shows a notification of follow request to the user.<br>
+    2 - User opens the notification.<br>
+    3 - User accepts the request.<br>
+    4 - System stores the data in the database.<br>
 
 14. YourHabitsMap (Uses same map as )<br>
    Actor: User<br>
