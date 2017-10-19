@@ -249,9 +249,7 @@
     
     Exception:<br>
     3. Network Connection is lost<br>
-    3.1 ?<br>
-    3.2 ?<br>
-
+    3.1 Return to step 1<br>
 
 15. ViewStats<br>
     Actor: User<br>
@@ -306,8 +304,7 @@
 
     Exception:<br>
     3. Network Connection is lost<br>
-    3.1 ?<br>
-    3.2 ?<br>
+    3.1 Return to step 1<br>
 
 
 17. UserLogin<br>
