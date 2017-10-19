@@ -48,13 +48,17 @@
    goal:                 user want to delete the record of habit<br>
    trigger:              user click the delete button (after entering the ViewHabit mode)<br>
    precondition:         user knows what habit want to delete<br>
-   postcondition:        after successfully delete, the record of the habit will be removed in elasticsearch<br>
+   postcondition:        after successfully delete, the record of the habit will be removed<br>
 
     Basic flow:<br>
     1 - User open a habit.<br>
-    2 -  User deletes the habit.<br>
-    3 - System delete the habit from the database.<br>
+    2 - User deletes the habit.<br>
+    3 - The Habit record is deleted.<br>
 
+   Exception:<br>
+   3. Network Connection is lost<br>
+   3.1 Habit deletion is stored locally<br>
+   3.2 When connection is restored, Habit record is removed<br> 
 
 4. ViewHabit<br>
    participating actor:  user/participant <br>
@@ -69,63 +73,68 @@
     2 - System shows detailed information about the habit.<br>
 
 
-5. AddEvent
-<br>Actors: User
-<br>Goal: Adds an Event
-<br>Trigger: Completing a Planned Habit
-<br>Precondition: There is an existing Habit 
-<br>Post-condition: On completion, creates an Event <br>
+5. AddEvent<br>
+   Actors: User<br>
+   Goal: Adds an Event<br>
+   Trigger: Completing a Planned Habit<br>
+   Precondition: There is an existing Habit <br>
+   Post-condition: On completion, creates an Event <br>
 
-Basic Flow: <br>
-1 - User Opens a Habit<br>
-2 - Habit is marked as complete<br>
-3 - User has option to add comments and photo and location<br>
-4 - Save Habit<br>
+   Basic Flow: <br>
+   1 - User Opens a Habit<br>
+   2 - Habit is marked as complete<br>
+   3 - User has option to add comments and photo and location<br>
+   4 - Save Habit<br>
 
-Exceptions: 
-<br>* Comment is too long, Truncate comment
-<br>* Picture is too large, error when uploading 
-<br>Qualities: 
-<br>* Comment no longer than 20 characters
-<br>* Photo can not exceed 65536 bytes
-  
+   Exceptions: 
+   3.1 User Enters Comment longer than 20 chars<br>
+   3.1.1 Prompt for smaller comment<br>
+   3.2 User Enters image larger than 65536 bytes<br>
+   3.2.1 Prompts for smaller image<br>
+   4. Network Connection is lost<br>
+   4.1 Habit is Stored locally<br>
+   4.2 When connection is restored Habit is synced <br> 
 
-6. EditEvent
-<br>Actors: User
-<br>Goal: Editing selected Event
-<br>Trigger: Opening an Event
-<br>Precondition: There is an existing Event
-<br>Post-condition: Commits changes to Event
 
-<br>Basic Flow:
-<br>* User Opens an Event
-<br>* System displays Event info
-<br>* User may edit the Event Fields
-<br>* User Saves Changes to Event
+6. EditEvent<br>
+   Actors: User<br>
+   Goal: Editing selected Event<br>
+   Trigger: Opening an Event<br>
+   Precondition: There is an existing Event<br>
+   Post-condition: Commits changes to Event<br>
 
-<br>Exceptions:
-<br>* Comment is too long, Truncate comment
-<br>* Picture is too large, error when uploading 
-<br>Qualities: 
-<br>* Comment no longer than 20 characters
-<br>* Photo can not exceed 65536 bytes
+   Basic Flow:<br>
+   1 - User Opens an Event<br>
+   2 - System displays Event info<br>
+   3 - User may edit the Event Fields<br>
+   4 - User Saves Changes to Event<br>
 
-7. DeleteEvent
-<br>Actors: User
-<br>Goal: Deletes selected Event
-<br>Trigger: Opens Event
-<br>Precondition: There is an existing Event
-<br>Post-condition: The selected Event is deleted
+   Exceptions: <br>
+   3.1 User Enters Comment longer than 20 chars<br>
+   3.1.1 Prompt for smaller comment<br>
+   3.2 User Enters image larger than 65536 bytes<br>
+   3.2.1 Prompts for smaller image<br>
+   4. Network Connection is lost<br>
+   4.1 Habit is Stored locally<br>
+   4.2 When connection is restored Habit is synced <br> 
 
-<br>Basic Flow:
-<br>* User Opens an Event
-<br>* User Selects Deletion Option
-<br>* Record is Deleted
 
-<br>Exceptions:
-<br>*
-<br>Qualities: 
-<br>If off line 
+7. DeleteEvent<br>
+   Actors: User<br>
+   Goal: Deletes selected Event<br>
+   Trigger: Opens Event<br>
+   Precondition: There is an existing Event<br>
+   Post-condition: The selected Event is deleted<br>
+
+   Basic Flow:<br>
+   1 - User Opens an Event<br>
+   2 - User Selects Deletion Option<br>
+   3 - Record is Deleted<br>
+
+   Exception:<br>
+   3. Network Connection is lost<br>
+   3.1 Habit deletion is stored locally<br>
+   3.2 When connection is restored, Habit record is removed<br> 
 
 8. ViewEvent
 <br>Actors: User
