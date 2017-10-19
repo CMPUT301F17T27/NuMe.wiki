@@ -7,8 +7,8 @@
    postcondition:        on success, user’s input will be stored <br>
 
    Basic flow:<br> 
-   1. User creates a new habit with title, reason, date, schedule.
-   2. System stores the habit.<br>
+    1. User creates a new habit with title, reason, date, schedule.<br>
+    2. System stores the habit.<br>
 
    Exception:<br>
    1.1 User Enters Title longer than 20 chars<br>
