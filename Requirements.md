@@ -1,135 +1,140 @@
 # Use Cases
 1. AddHabit<br>
-   participating actor:  user/participant<br>
-   goal:                 user add new habit with brief title, reason, date to start, schedules<br>
-   trigger:              user click the add habit button (on the side bar)<br>
-   precondition:         user knows the habit’s title, reason, date to start and schedules (to practice the habit)<br>
-   postcondition:        on success, user’s input will be stored <br>
+   Actors:               User<br>
+   Goal:                 User adds a new habit with a title, reason, date to start, and schedule<br>
+   Trigger:              User clicks the add habit button (on the side bar)<br>
+   Pre-condition:        User knows the habit’s title, reason, date to start, and schedule<br>
+   Post-condition:       The habit is stored <br>
 
-   Basic flow:<br> 
-   1 - User creates a new habit with title, reason, date to start, schedule.<br>
-   2 - System stores the habit.<br>
+   Basic flow:<br>
+   1 - The user clicks the add habit button on their profile page
+   2 - The user fills out the habit title, reason, date to start, and schedule fields<br>
+   3 - The user clicks save, and the the habit is stored<br>
 
    Exception:<br>
-   1.1 User Enters Title longer than 20 chars<br>
-   1.1.1 Prompt for smaller title<br>
-   1.2 User Enters reason longer than 30 chars<br>
-   1.2.1 Prompts for smaller reason<br>
-   2. Network Connection is lost<br>
-   2.1 Habit is Stored locally<br>
-   2.2 When connection is restored Habit is synced <br> 
+   2.1 User enters title longer than 20 chars<br>
+   2.1.1 Prompt for smaller title<br>
+   2.2 User enters reason longer than 30 chars<br>
+   2.2.1 Prompt for smaller reason<br>
+   3. Network Connection is lost<br>
+   3.1 Habit is stored locally<br>
+   3.2 When the connection is restored the habit is synced<br> 
 
 
 
 2. EditHabit<br>
-   participating actor:  user/participant <br>
-   goal:                 user want to edit the title, reason, date to start, and schedules<br>
-   trigger:              user click the edit button to enable the editText file<br>
-   precondition:         user knows what habit to edit and what want to edit<br>
-   postcondition:        after on success, the data of the habit will be updated<br>
+   Actor:                User<br>
+   Goal:                 The user edits the title, reason, date to start, and/or schedule of the habit<br>
+   Trigger:              The user clicks the edit button in ViewHabit<br>
+   Pre-condition:        The habit exists<br>
+   Post-condition:       The data of the habit will be updated<br>
 
    Basic flow:<br>
-   1 - User selects a habit.<br>
-   2 - User edits title, reason, date and schedules of the habit.<br>
-   3 - Commits changes to Habit.<br>
+   1 - While viewing a habit, the user clicks the edit button<br>
+   2 - User edits the title, reason, date to start, and schedule of the habit<br>
+   3 - Saves changes to habit, and returns to ViewHabit of that particular habit<br>
 
    Exception:<br>
-   2.1 User Enters Title longer than 20 chars<br>
+   2.1 User enters a title longer than 20 chars<br>
    2.1.1 Prompt for smaller title<br>
-   2.2 User Enters reason longer than 30 chars<br>
-   2.2.1 Prompts for smaller reason<br>
+   2.2 User enters a reason longer than 30 chars<br>
+   2.2.1 Prompt for smaller reason<br>
    3. Network Connection is lost<br>
-   3.1 Habit is Stored locally<br>
-   3.2 When connection is restored Habit is synced <br> 
+   3.1 Habit is stored locally<br>
+   3.2 When the connection is restored, the habit is synced <br> 
+
 
 
 3. DeleteHabit<br>
-   participating actor:  user/participant <br>
-   goal:                 user want to delete the record of habit<br>
-   trigger:              user click the delete button (after entering the ViewHabit mode)<br>
-   precondition:         user knows what habit want to delete<br>
-   postcondition:        after successfully delete, the record of the habit will be removed<br>
+   Actor:                User<br>
+   Goal:                 The user deletes the habit<br>
+   Trigger:              The user clicks the delete button while in ViewHabit<br>
+   Pre-condition:        The habit exists<br>
+   Post-condition:       The habit gets deleted<br>
 
     Basic flow:<br>
-    1 - User open a habit.<br>
-    2 - User deletes the habit.<br>
-    3 - The Habit record is deleted.<br>
+    1 - User open a habit<br>
+    2 - User clicks delete<br>
+    3 - The habit is deleted and the user is returned to their profile/habits list page<br>
 
    Exception:<br>
    3. Network Connection is lost<br>
    3.1 Habit deletion is stored locally<br>
-   3.2 When connection is restored, Habit record is removed<br> 
+   3.2 When the connection is restored, the habit record is removed<br> 
+
+
 
 4. ViewHabit<br>
-   participating actor:  user/participant <br>
-   goal:                 user want to view what habit need to be done today, and the habit with detailed 
-                         information<br>
-   trigger:              User selects a habit <br>
-   precondition:         User has pre-existing habit <br>
-   postcondition:        Displays detailed information about the habit.<br>
+   Actor:  user/participant <br>
+   Goal:                 View the information of a single habit and give buttons to edit and delete the habit<br>
+   Trigger:              User selects a habit <br>
+   Pre-condition:        The habit exists<br>
+   Post-condition:       The details of a habit are displayed<br>
 
     Basic flow:<br>
-    1 - User open a habit.<br>
-    2 - Displays detailed information about the habit.<br>
+    1 - User opens a habit<br>
+    2 - The details of the habit are displayed<br>
+
 
 
 5. AddEvent<br>
    Actors: User<br>
-   Goal: Adds an Event<br>
-   Trigger: Completing a Planned Habit<br>
-   Precondition: There is an existing Habit <br>
-   Post-condition: On completion, creates an Event <br>
+   Goal: Adds an event<br>
+   Trigger: User clicks the add button in the eventHistoryList<br>
+   Pre-condition: There is an existing habit <br>
+   Post-condition: On completion, creates an event <br>
 
    Basic Flow: <br>
    1 - User Opens a Habit<br>
-   2 - Habit is marked as complete<br>
-   3 - User has option to add comments and photo and location<br>
-   4 - Save Habit<br>
+   2 - User clicks AddEvent<br>
+   3 - User is brought to a new page where they can add a photo, location, and comment to their event<br>
+   4 - User saves the event and is brought back to the ViewHabit page<br>
 
    Exceptions: 
    3.1 User Enters Comment longer than 20 chars<br>
    3.1.1 Prompt for smaller comment<br>
-   3.2 User Enters image larger than 65536 bytes<br>
-   3.2.1 Prompts for smaller image<br>
+   3.2 User enters image larger than 65536 bytes<br>
+   3.2.1 Prompt for smaller image<br>
    4. Network Connection is lost<br>
-   4.1 Habit is Stored locally<br>
-   4.2 When connection is restored Habit is synced <br> 
+   4.1 Habit is stored locally<br>
+   4.2 When the connection is restored, the habit is synced <br> 
 
 
 6. EditEvent<br>
    Actors: User<br>
-   Goal: Editing selected Event<br>
-   Trigger: Opening an Event<br>
-   Precondition: There is an existing Event<br>
-   Post-condition: Commits changes to Event<br>
+   Goal: Edit the selected event<br>
+   Trigger: An event is selected from either the eventHistoryList or the event list from a particular habit<br>
+   Pre-condition: There is an existing event<br>
+   Post-condition: The user edits the event<br>
 
    Basic Flow:<br>
-   1 - User Opens an Event<br>
-   2 - System displays Event info<br>
-   3 - User may edit the Event Fields<br>
-   4 - User Saves Changes to Event<br>
+   1 - User opens an event (which takes them to ViewEvent)<br>
+   2 - User clicks the edit button<br>
+   3 - User edits the photo, comment, and date completed fields<br>
+   4 - User saves the changes and is brought back to ViewEvent<br>
 
    Exceptions: <br>
-   3.1 User Enters Comment longer than 20 chars<br>
+   3.1 User enters comment longer than 20 chars<br>
    3.1.1 Prompt for smaller comment<br>
-   3.2 User Enters image larger than 65536 bytes<br>
-   3.2.1 Prompts for smaller image<br>
-   4. Network Connection is lost<br>
-   4.1 Habit is Stored locally<br>
-   4.2 When connection is restored Habit is synced <br> 
+   3.2 User enters image larger than 65536 bytes<br>
+   3.2.1 Prompt for smaller image<br>
+   4. Network connection is lost<br>
+   4.1 Habit is stored locally<br>
+   4.2 When the connection is restored habit is synced <br> 
+
 
 
 7. DeleteEvent<br>
    Actors: User<br>
-   Goal: Deletes selected Event<br>
-   Trigger: Opens Event<br>
-   Precondition: There is an existing Event<br>
-   Post-condition: The selected Event is deleted<br>
+   Goal: Delete selected Event<br>
+   Trigger: User clicks delete in the ViewEvent page<br>
+   Precondition: There is an existing event<br>
+   Post-condition: The selected event is deleted<br>
 
    Basic Flow:<br>
-   1 - User Opens an Event<br>
-   2 - User Selects Deletion Option<br>
-   3 - Record is Deleted<br>
+   1 - User opens an event, which takes them to ViewEvent<br>
+   2 - User clicks the delete button<br>
+   3 - The event is deleted and the user goes back to the ViewHabit<br>
 
    Exception:<br>
    3. Network Connection is lost<br>
