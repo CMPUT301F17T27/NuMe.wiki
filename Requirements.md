@@ -7,7 +7,7 @@
    Post-condition:       The habit is stored <br>
 
    Basic flow:<br>
-   1 - The user clicks the add habit button on their profile page
+   1 - The user clicks the add habit button on their profile page<br>
    2 - The user fills out the habit title, reason, date to start, and schedule fields<br>
    3 - The user clicks save, and the the habit is stored<br>
 
