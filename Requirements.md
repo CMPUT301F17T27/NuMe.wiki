@@ -1,6 +1,6 @@
 # Use Cases
 1. AddHabit<br>
-   Actors:               User<br>
+   Actor:               User<br>
    Goal:                 User adds a new habit with a title, reason, date to start, and schedule<br>
    Trigger:              User clicks the add habit button (on the side bar)<br>
    Pre-condition:        User knows the habit’s title, reason, date to start, and schedule<br>
@@ -65,7 +65,7 @@
 
 
 4. ViewHabit<br>
-   Actor:  user/participant <br>
+   Actor:                User<br>
    Goal:                 View the information of a single habit and give buttons to edit and delete the habit<br>
    Trigger:              User selects a habit <br>
    Pre-condition:        The habit exists<br>
