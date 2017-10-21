@@ -217,14 +217,14 @@
     Goal: Send a follow request to a given user<br>
     Trigger: The user clicks the follow button beside a name on the SearchProfiles page<br>
     Pre-condition: The search list from SearchProfiles isn't empty<br>
-    Post-condition: The request appears in the target user's RequestList<br>
+    Post-condition: The request appears in the target user's notifications<br>
     Qualities:<br>
     *Not allow requests after 1 has been declined. To prevent spam<br>
 
     Basic flow:<br>
     1 - User searches for a profile using SearchProfiles<br>
     2 - User clicks follow beside a name in the list<br>
-    3 - System sends the request to the user that will appear in their RequestList<br>
+    3 - System sends the request to the user that will appear in their notifications<br>
  
 
 
