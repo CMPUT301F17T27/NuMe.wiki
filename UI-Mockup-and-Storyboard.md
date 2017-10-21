@@ -78,17 +78,17 @@ This is the Follow Someone page. You can search for fellow users, click their pr
 2. This is the Search results. It shows the user's name and profile picture, and you can click this to access their profile.
 3. This is a Follow button that you could click to follow the user.
 
-![Habit](https://78.media.tumblr.com/536f6b1f6c8ae94e82d121cc5b595627/tumblr_oxsu201D991ri8iwoo9_400.png)
+![Habit](https://78.media.tumblr.com/01031779c0f15e66fc24612c881c9ecf/tumblr_oy6x0eOO8n1ri8iwoo1_400.png)
 
-This is the page for a Habit. It shows you the details of the Habit, allows you to edit the details, view and add new events, and delete the Habit.
+This is the page for a Habit. It shows you the details of the Habit, allows you to edit the details (if this is your Habit), view and add new events, and delete the Habit.
 
-1. The name of the Habit is presented. An Edit button allows you to open a pop-up to change the name.
-2. The Reason for the Habit is presented, as is an Edit button to change it. 
-3. The Frequency for the Habit is presented, as is an Edit button to change it. 
-4. This is a list of the Events in this Habit, and an Add Event button allows you to add a Habit.
-5. This is an Event that you can click on to view and edit details, and to delete an Event. It has the description of the Event, the date and time, and, if they exist, a picture and a location.
-6. This is the status to show how consistent you are with your habit. It might say "Great!" and show a green circle if you're keeping up with the Habit, "Slowing down" and a yellow circle if you missed an Event, and "Stopped" and a red circle if you missed a few Events.
-7. This button allows you to delete the Habit.
+1. This button allows you to edit the Habit (not present if this is someone else's Habit
+2. The details for the Habit are listed. 
+3. This button allows the owner of the Habit to add an Event for it 
+4. This is a list of the Events in this Habit. They can be clicked on and you can go to that event.
+5. This is the status to show how consistent you are with your habit. It might say "Great!" and show a green circle if you're keeping up with the Habit, "Slowing down" and a yellow circle if you missed an Event, and "Stopped" and a red circle if you missed a few Events.
+6. This button takes you to the Statistics page for the Habit
+7. This button allows you to delete the Habit, if it is your Habit.
 8. This button gets you out of this page to the main page.
 
 ![Add or Edit Event](https://78.media.tumblr.com/fa69644ba1cf692cd0e0cd0f6a281ca4/tumblr_oy6ws89dQI1ri8iwoo1_400.png)
