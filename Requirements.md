@@ -228,17 +228,19 @@
  
 
 
-13. RequestList<br>
+13. Notifications<br>
     Actor: User<br>
-    Goal: View the list of requests sent to you and accept or reject them<br>
-    Trigger: User clicks the requests button on their profile page<br>
-    Pre-condition: None (The user can view this page with no requests)<br>
-    Post-condition: The user has viewed their requests<br> 
+    Goal: View the list of follow requests and people who are beating you at a particular habit type<br>
+    Trigger: User clicks the notifications button on their profile page<br>
+    Pre-condition: None (The user can view this page with no notifications)<br>
+    Post-condition: The user has viewed their notifications<br>
+    Qualities:
+    *All notifications send a push notification
 
     Basic flow:<br>
-    1 - The user clicks on the requests button on their profile page<br>
-    2 - User accepts or rejects the requests<br>
-    3 - System stores the action taken in the database<br>
+    1 - The user clicks on the notifications button on their profile page<br>
+    2 - User either sees that someone is beating them or clicks the accept/reject button beside the list item<br>
+    3 - System stores the action taken (if any) in the database<br>
 
     Exception:<br>
     3. Network Connection is lost<br>
