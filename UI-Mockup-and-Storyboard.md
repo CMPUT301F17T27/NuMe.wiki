@@ -127,7 +127,7 @@ This is the page to add your Profile. This is the first page you'll ever see in 
 This is the page for someone's Profile. You can view their details, follow them, and see what their Habits and Events are.
 
 1. This shows details about the user, like their Username and Profile Photo.
-2. This allows a user to Follow this user.
+2. This allows a user to Follow this user. If this is the user's own profile, this button will say "Notifications", and the user can access their notifications.
 3. This shows a list of Habits of this user that other users can click on and look at.
 4. This shows a list of Events of this user that other users can click on and look at.
 
