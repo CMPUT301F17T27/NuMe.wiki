@@ -59,9 +59,9 @@ This is the View Events page. You can view a list of your Events, and you can cl
 
 1. This is how an event is displayed. It shows what Habit it is part of, what the event was, a picture, if it was added, when it was added, and where the Event took place, if Geolocation was added. 
 
-![Add Habit](https://78.media.tumblr.com/d4bc8946a3fa0c56bf133b33c34da82c/tumblr_oxsu201D991ri8iwoo8_400.png)
+![Add or Edit Habit](https://78.media.tumblr.com/b7b69441167c2a99945e2ac86ee0f09e/tumblr_oy6wio9Rks1ri8iwoo1_400.png)
 
-This is the Add Habit page. The user can add a new Habit to track and add new Events to.
+This is the Add Habit or Edit Habit page. The user can add a new Habit to track and add new Events to, or change the details of an existing Habit.
 
 1. This is where you can add a name to the Habit.
 2. You can give a Reason for the user adding this Habit (e.g. to lose weight, to learn all of your lines, etc.).
