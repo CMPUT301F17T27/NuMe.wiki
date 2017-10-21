@@ -128,6 +128,15 @@ This is the page for someone's Profile. You can view their details, follow them,
 3. This shows a list of Habits of this user that other users can click on and look at.
 4. This shows a list of Events of this user that other users can click on and look at.
 
+![Notifications](https://78.media.tumblr.com/9de9f3806cde419a37a5cd1fd832cf67/tumblr_oy6yl2aMWt1ri8iwoo1_400.png)
+
+This is the page for your Notifications. The user can approve or decline follow requests, and see who is ahead of them on the leaderboards for their habits. 
+
+1. This is the list of different follow requests you have for people to follow you.
+2. This button is for accepting follow requests.
+3. This button is for declining follow requests. 
+4. This shows which users are ahead of you on the leaderboards for certain habits, encouraging people to have longer Habit streaks. 
+
 # Storyboard
 
 ## Adding an event to a habit
