@@ -1,8 +1,27 @@
 # User Interface
 
+![Login](https://78.media.tumblr.com/02a7b0d3445c7f26cb2a1280e2104d45/tumblr_oy5svykfXP1ri8iwoo1_250.png)
+
+This is the login page. The user can log in to their account, or, if they don't have one, they can create an account.
+
+1. This is a text input box to enter in a username.
+2. This is a text input box to enter in a password.
+3. This is a button that the user clicks to log in to their account.
+4. This button allows the user to go to a "Create Account" activity.
+
+![CreateAccount](https://78.media.tumblr.com/8a70ec709277c361e5178faac5028802/tumblr_oy5svykfXP1ri8iwoo2_250.png) 
+
+This is the page for the user to create a new NuMe account. 
+
+1. This is a text input box for the user to enter a uniquely identifiable username.
+2. This is a text input box for the user to enter their real name.
+3. This is a text input box for the user to enter the password associated with their account.
+4. This OK button allows the user to create their own account based on what was entered into the text input boxes.
+5. This Cancel button exits back to the login screen without changing anything, such as adding a new profile. 
+
 ![Main Menu](https://78.media.tumblr.com/807f1691a9cd8af446a86fed4cc5910b/tumblr_oxsu201D991ri8iwoo4_400.png)
 
-This is the main menu that opens when you open the app. It shows the list of Habits that are coming up for the user to add an Event to and keep the habit up.
+This is the View Habits activity that opens when you log in to the app. It shows the list of Habits that are coming up for the user to add an Event to and keep the habit up.
 
 1. This icon takes you to a pop-up menu to go to other pages. It is accessible from every screen.
 2. This is the list of Habits, ordered by how soon you need to add an event to it. If you click on a Habit, it will take you to a screen that will allow you to edit the Habit, delete the Habit, or add an event for the Habit.
