@@ -179,7 +179,7 @@
 
 
 
-10. ViewHabitHistory<br>
+10. ViewHabitEvents<br>
    Actor: User<br>
    Goal: Get a rundown of your past habit events<br>
    Trigger: User clicks view habit events button from the profile page<br>
@@ -237,107 +237,110 @@
 
     Basic flow:<br>
     1 - The user clicks on the requests button on their profile page<br>
-    2 - User opens the notification.<br>
-    3 - User accepts or rejects the request.<br>
-    4 - System stores the data in the database.<br>
+    2 - User accepts or rejects the requests<br>
+    3 - System stores the action taken in the database<br>
 
-    Exception:<br>
-    4. Network Connection is lost<br>
-    4.1 Follower decision is stored locally<br>
-    4.2 When connection is restored, Follower decision is commited<br> 
-
-14. YourHabitsMap (Uses same map as )<br>
-    Actor: User<br>
-    Goal: See the location of your habits<br>
-    Trigger: User selects Show Habit Locations<br>
-    Precondition: (none, you can still view the map with no habits)<br>
-    Post-condition: You have viewed the location of the habits.<br>
-    Qualities:<br>
-
-    Basic flow:<br>
-    1 - User opens profile.<br>
-    2 - Systems shows the profile.<br>
-    3 - User opens the map of habits.<br>
-    4 - User Selects View Own Habits <br>
-    5 - System shows the map with locations of habits based on Habit History.<br>
-    6 - User has optional to highlight habits within 5km<br>
-    
     Exception:<br>
     3. Network Connection is lost<br>
-    3.1 Return to step 1<br>
+    3.1 Follow decision is stored locally<br>
+    3.2 When the connection is restored, the follow decision is synced<br> 
+
+
+
+14. YourEventsMap<br>
+    Actor: User<br>
+    Goal: See the location of your habit events from your filtered list on ViewHabitEvents
+    Trigger: The user either clicks the map button in the ViewHabitEvents page<br>
+    Pre-condition: None (you can still view the map with no habits)<br>
+    Post-condition: You have viewed the location of your habit events<br>
+    Qualities:<br>
+    
+    Basic flow:<br>
+    1 - User clicks the map button in the ViewHabitEvents page<br>
+    2 - User optionally toggles the highlight within 5km button<br>
+    3 - If button is toggled on, only the habit events within 5km are displayed<br>
+    4 - If button is toggled off, all the habits from the filtered ViewHabitEvents list are shown<br>
+    
+    Exception:<br>
+    1. Network Connection is lost<br>
+    1.1 Return to the ViewHabitEvents page<br>
+
+
 
 15. ViewStats<br>
     Actor: User<br>
-    Goal: To see Habit Statistics <br>
-    Trigger: User Opens Stats on specific habit<br>
-    Precondition: Habit is pre-existing<br>
-    Post-condition: Stats are shown to User<br> 
+    Goal: To see a habit's statistics <br>
+    Trigger: User clicks the stats button in the ViewHabit page<br>
+    Pre-condition: Habit is exists<br>
+    Post-condition: Stats are shown to the user<br> 
 
     Basic flow:<br>
-    1 - User opens a habit.<br>
-    2 - User opens veiwStats.<br>
-    3 - displays stats for selected Habit<br> 
+    1 - User opens a habit<br>
+    2 - User clicks the view stats button<br>
+    3 - The stats are displayed for the selected habit<br> 
+
+
 
 16. CreateAccount<br>
     Actor: User<br>
-    Goal: Creates an Account<br>
-    Trigger: User selects Create Account<br>
-    Precondition: <br>
+    Goal: The user creates an account<br>
+    Trigger: User clicks the create account button on the login page<br>
+    Pre-condition: None<br>
     Post-condition: Account is created<br>
 
     Basic flow:<br>
-    1 - User selects CreateAccount<br>
-    2 - User enters Username, Password and Real name<br>
-    3 - User selects save<br>
-    4 - Account is Created<br> 
+    1 - User clicks the create account button on the login page<br>
+    2 - User enters a username, password, and their full name<br>
+    3 - User clicks save<br>
+    4 - The account is saved to the database and the user goes back to the login page<br> 
 
     Exception:<br>
     2.1 User Enters empty fields <br>
-    2.1.1 Prompts for mandatory fields<br>
-    2.2 User Enters taken Username<br>
-    2.2.1 Prompts for smaller reason<br>
-    4. Network Connection is lost<br>
-    4.1 Account info is stored locally<br>
-    4.2 When connection is restored, Account info is commited<br> 
+    2.1.1 Prompt for mandatory fields<br>
+    2.2 User enters a taken username<br>
+    2.2.1 Prompt for a different username<br>
+    4. Network connection is lost<br>
+    4.1 Prompt that the connection must be restored before an account is created
 
-17. FollowingHabitsMap<br>
+
+
+17. FollowingEventsMap<br>
     Actor: User<br>
-    Goal: See the location of habits from people you're following<br>
-    Trigger: User selects Show Habit Locations<br>
-    Precondition: You are following Users<br>
-    Post-condition: You have the locations of the habits from people you're following.<br>
+    Goal: See the location of habit events from people you're following<br>
+    Trigger: User clicks the map button on the ViewFollowingHabits page<br>
+    Pre-condition: None (You can click the map button when, you're not following anyone)<br>
+    Post-condition: You see the locations of the habit events from people you're following.<br>
     Qualities:<br>
     *Highlight habit events for my followers who are within 5km<br>
 
     Basic flow:<br>
-    1 - User opens profile.<br>
-    2 - Systems shows the profile.<br>
-    3 - User opens the map of habits.<br>
-    4 - User Selects Following Habits <br>
-    5 - System shows the map with locations of people your following habits.<br>
-    6 - User has optional to highlight habits within 5km<br>
+    1 - User clicks the map button on the ViewFollowingHabits page<br>
+    2 - The map is displayed<br>
+    3 - The user can optionally toggle the highlight within 5km button<br>
+    4 - If toggled on, only habit events within 5km of them are shown<br>
+    5 - If toggled off, all habit events of people they're following are shown<br>
 
     Exception:<br>
-    3. Network Connection is lost<br>
-    3.1 Return to step 1<br>
+    2. Network Connection is lost<br>
+    2.1 Return to the ViewFollowingHabits page<br>
+
 
 
 17. UserLogin<br>
     Actor: User<br>
-    Goal: User Logins into their Profile<br>
-    Trigger: User selects login<br>
-    Precondition: You have an account<br>
-    Post-condition: You are login into your profile.<br>
+    Goal: User logs in to their profile<br>
+    Trigger: User enters their login info and clicks the login button on the login page<br>
+    Pre-condition: The user has an account<br>
+    Post-condition: The user is logged in and is brought to their profile<br>
     Qualities:<br>
  
     Basic flow:<br>
-    1 - User selects Login<br>
-    2 - User enters account info<br>
-    3 - User submits info<br>
-    4 - User is logged in <br>
+    1 - User enters their info<br>
+    2 - User clicks login<br>
+    3 - User is brought to their profile page if the info is correct
 
     Exception:<br>
-    3 User submits incorrect info<br>
-    3.1 Prompts user to re-enter info<br>
-    4. Network Connection is lost<br>
-    3.1 Prompts User to try again at later time<br>
+    2.1 User submits incorrect info<br>
+    2.1.1 Prompts user to re-enter info<br>
+    2.2 Network connection is lost<br>
+    2.2.1 Prompt the user to try again when they have re-connected<br>
