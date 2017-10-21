@@ -91,6 +91,15 @@ This is the page for a Habit. It shows you the details of the Habit, allows you 
 7. This button allows you to delete the Habit, if it is your Habit.
 8. This button gets you out of this page to the main page.
 
+![Statistics](https://78.media.tumblr.com/790d9349c546a1aaf8d186a09d4490bf/tumblr_oy6zooVrgk1ri8iwoo1_400.png)
+
+This is the Statistics page. It shows statistics for someone's Habit.
+
+1. This shows the number of Events added to the Habit. 
+2. This bar graph gives us how many events were done per month, say, for the last three months.
+3. This shows the current streak you have with your Habit, as well as the Highest Streak for this Habit done by this user.
+4. This line graph shows how active the user was with this habit over time. 
+
 ![Add or Edit Event](https://78.media.tumblr.com/fa69644ba1cf692cd0e0cd0f6a281ca4/tumblr_oy6ws89dQI1ri8iwoo1_400.png)
 
 This is the Add Event or Edit Event page. You enter a description of the Event, then you can optionally add a comment, photo, and location. These details can be edited later.
