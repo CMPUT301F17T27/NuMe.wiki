@@ -102,17 +102,14 @@ This is the Add Event or Edit Event page. You enter a description of the Event, 
 5. Press the OK button to add the Event.
 6. Press the Cancel button to exit this page without adding or editing an Event.
 
-![Event](https://78.media.tumblr.com/8960d90218bbaa85670f1d31b12c0c46/tumblr_oxsu201D991ri8iwoo3_400.png)
+![Event](https://78.media.tumblr.com/b62faac365338bb72ec0bb926047c78a/tumblr_oy6xfwN5He1ri8iwoo1_400.png)
 
 This is the page for an Event. You can view and edit all of the Event's details, and also delete the Event.
 
-1. This is the Description of the Event that can be edited. 
-2. This is the Comment of the Event that can be edited or added. 
-3. This is the Date of the Event.
-4. This is the Photo of the Event that can be edited or added.
-5. This is the Location of the Event that can be edited or added.
-6. This button allows you to Delete the Event.
-7. This Done button exits you from this Event page.
+1. This is the details of an event listed out. 
+2. This is the button that takes you to edit the details of the Event, if this is your event. 
+3. This button allows you to Delete the Event, if this is your Event.
+4. This Done button exits you from this Event page.
 
 ![AddProfile](https://78.media.tumblr.com/be3747252c98162d46ec8671e22dbbc4/tumblr_oxsu3gQaJC1ri8iwoo8_400.png)
 
