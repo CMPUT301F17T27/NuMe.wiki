@@ -67,8 +67,8 @@ This is the Add Habit or Edit Habit page. The user can add a new Habit to track 
 2. You can give a Reason for the user adding this Habit (e.g. to lose weight, to learn all of your lines, etc.).
 3. You can add a Date to start the Habit. If all fields left blank, the Start Date is today. If any of the fields are left blank, the app makes the Start Date the next possible date, based on the fields given.
 4. The Frequency of the Habit is chosen (e.g. Daily, Weekly, Monthly, or a custom one given by the user, like by days of the week, for example).
-5. Click the OK button to add the new Habit.
-6. Click the Cancel button to get out of the page without adding a new Habit. 
+5. Click the OK button to add the new Habit or edit an existing one.
+6. Click the Cancel button to get out of the page without adding or editing a new Habit. 
 
 ![FollowerSearch](https://78.media.tumblr.com/401f5c1fa34d136f219c8af0debf5c34/tumblr_oxsu201D991ri8iwoo1_400.png)
 
@@ -91,16 +91,16 @@ This is the page for a Habit. It shows you the details of the Habit, allows you 
 7. This button allows you to delete the Habit.
 8. This button gets you out of this page to the main page.
 
-![AddEvent](https://78.media.tumblr.com/a309b71ad649b225ef071ea49f918083/tumblr_oxsu201D991ri8iwoo2_400.png)
+![Add or Edit Event](https://78.media.tumblr.com/fa69644ba1cf692cd0e0cd0f6a281ca4/tumblr_oy6ws89dQI1ri8iwoo1_400.png)
 
-This is the Add Event page. You enter a description of the Event, then you can optionally add a comment, photo, and location.
+This is the Add Event or Edit Event page. You enter a description of the Event, then you can optionally add a comment, photo, and location. These details can be edited later.
 
 1. This is the box for entering in the Description of an Event.
 2. This is the box to add an optional Comment.
 3. You can add a Photo to your Event here.
 4. You can add a Location to your Event here.
 5. Press the OK button to add the Event.
-6. Press the Cancel button to exit this page without adding an Event.
+6. Press the Cancel button to exit this page without adding or editing an Event.
 
 ![Event](https://78.media.tumblr.com/8960d90218bbaa85670f1d31b12c0c46/tumblr_oxsu201D991ri8iwoo3_400.png)
 
