@@ -78,9 +78,9 @@
 
 
 5. AddEvent<br>
-   Actors: User<br>
+   Actor: User<br>
    Goal: Adds an event<br>
-   Trigger: User clicks the add button in the eventHistoryList<br>
+   Trigger: User clicks the add button in the ViewHabit page<br>
    Pre-condition: There is an existing habit <br>
    Post-condition: On completion, creates an event <br>
 
@@ -101,9 +101,9 @@
 
 
 6. EditEvent<br>
-   Actors: User<br>
+   Actor: User<br>
    Goal: Edit the selected event<br>
-   Trigger: An event is selected from either the eventHistoryList or the event list from a particular habit<br>
+   Trigger: An event is selected from the ViewEventHistory page<br>
    Pre-condition: There is an existing event<br>
    Post-condition: The user edits the event<br>
 
@@ -125,8 +125,8 @@
 
 
 7. DeleteEvent<br>
-   Actors: User<br>
-   Goal: Delete selected Event<br>
+   Actor: User<br>
+   Goal: Delete selected event<br>
    Trigger: User clicks delete in the ViewEvent page<br>
    Precondition: There is an existing event<br>
    Post-condition: The selected event is deleted<br>
@@ -134,99 +134,109 @@
    Basic Flow:<br>
    1 - User opens an event, which takes them to ViewEvent<br>
    2 - User clicks the delete button<br>
-   3 - The event is deleted and the user goes back to the ViewHabit<br>
+   3 - The event is deleted and the user is brought back to the ViewEventHistory page<br>
 
    Exception:<br>
    3. Network Connection is lost<br>
    3.1 Habit deletion is stored locally<br>
-   3.2 When connection is restored, Habit record is removed<br> 
+   3.2 When the connection is restored, the habit record is removed<br> 
+
+
 
 8. ViewEvent<br>
-   Actors: User<br>
+   Actor: User<br>
    Goal: View an existing event<br>
-   Trigger: Opens Habit<br>
-   Precondition: There's an existing event.<br>
+   Trigger: User clicks an event from the ViewEventHistory page<br>
+   Pre-condition: There's an existing event<br>
    Post-condition: The user has viewed the event<br>
    Qualities:<br>
    *ALL available details of the habit can be seen<br>
 
    Basic Flow:<br>
-   1 - User Opens an Event<br>
-   2 - System displays Event info<br>
+   1 - User clicks an event from the ViewEventHistory page<br>
+   2 - The event info is displayed<br>
+
+
 
 9. EditProfile<br>
-   Actors: User<br>
+   Actor: User<br>
    Goal: Edit your profile<br>
-   Trigger: Selects profile settings<br>
-   Precondition: You have an existing account and logged in<br>
-   Post-condition: Commits updated Profile info<br>
+   Trigger: Selects edit profile on their profile page<br>
+   Pre-condition: You have an existing account and are logged in<br>
+   Post-condition: Saves updated profile info<br>
    Qualities:<br>
    *Be uniquely identifiable<br>
 
    Basic flow:<br>
-   1 - User opens profile settings.<br>
-   2 - User changes profile information.<br>
-   3 - System stores changes in the database.<br>
+   1 - User clicks the edit profile button<br>
+   2 - User changes profile information<br>
+   3 - System stores the changes in the database<br>
 
    Exception:<br>
-   3. Network Connection is lost<br>
-   3.1 Habit deletion is stored locally<br>
-   3.2 When connection is restored, Habit record is removed<br> 
+   3. Network connection is lost<br>
+   3.1 Profile changes are stored locally<br>
+   3.2 When the connection is restored, the profile changes are synced<br> 
+
+
 
 10. ViewHabitHistory<br>
-   Actors: User<br>
-   Goal: Get a rundown of your past habits<br>
-   Trigger: Opens profile<br>
-   Precondition:(none, can view with no habits)<br>
-   PostCondition: Display past Habits in reverse Chronological order<br>
+   Actor: User<br>
+   Goal: Get a rundown of your past habit events<br>
+   Trigger: User clicks view habit events button from the profile page<br>
+   Pre-condition: None (can view with no habits)<br>
+   Post-condition: Display past habit events in reverse chronological order<br>
     Qualities:<br>
     *Sorted newest first<br>
     *Option to sort by habit type<br>
     *Search for habits whose comment contains a given word<br>
 
     Basic flow:<br>
-    1 - User opens profile.<br>
-    2 - User has option to filter based on criteria<br> 
-    3 - System shows a list of habits.<br>
+    1 - User clicks the view habit events button on the profile page<br>
+    2 - User has the option to filter based on criteria<br> 
+    3 - System shows a list of filtered habit events<br>
 
 
-11. ViewFollowingHabits (Edited from ViewFollowersHabits for more clarity)<br>
+
+11. ViewFollowingHabits<br>
     Actor: User<br>
     Goal: See the habits and events of all the people you are following<br>
-    Trigger: On their main page/feed (~expand~)<br>
-    Precondition: User is following someone and that person has accepted<br>
-    Post-condition: They have seen the habits and events of who they are following<br>
+    Trigger: User clicks on the view following button on their profile page<br>
+    Pre-condition: None (they can go to this page when they aren't following anyone)<br>
+    Post-condition: They have seen the habits and events of whom they are following<br>
     Qualities:<br>
     *View the habits of who you're following, not just who you've requested to follow<br>
 
     Basic flow:<br>
-    1 - User opens the main page.<br>
-    2 - System shows a list of habits of people user is following.<br>
+    1 - User clicks on the view following button<br>
+    2 - System shows a list of habits from people that the user is following<br>
+
 
 
 12. FollowUser<br>
     Actor: User<br>
     Goal: Send a follow request to a given user<br>
-    Trigger: On the user's profile (~expand~)<br>
-    Precondition: They are on the profile page of who they want to follow<br>
-    Post-condition: They request appears somewhere for the target user<br>
+    Trigger: The user clicks the follow button beside a name on the SearchProfiles page<br>
+    Pre-condition: The search list from SearchProfiles isn't empty<br>
+    Post-condition: The request appears in the target user's RequestList<br>
     Qualities:<br>
     *Not allow requests after 1 has been declined. To prevent spam<br>
 
     Basic flow:<br>
-    1 - User goes to other user's profile.<br>
-    2 - User sends the following request.<br>
-    3 - System sends the request to the user.<br>
+    1 - User searches for a profile using SearchProfiles<br>
+    2 - User clicks follow beside a name in the list<br>
+    3 - System sends the request to the user that will appear in their RequestList<br>
  
-13. AcceptFollower<br>
+
+
+13. RequestList<br>
     Actor: User<br>
-    Goal: Accept/Reject a follow request<br>
-    Trigger: In the user's notification of the request<br>
-    Precondition: There was a request in  the first place<br>
-    Post-condition: The request has either been accepted or rejected<br> 
+    Goal: View the list of requests sent to you and accept or reject them<br>
+    Trigger: User clicks the requests button on their profile page<br>
+    Pre-condition: None (The user can view this page with no requests)<br>
+    Post-condition: The user has viewed their requests<br> 
 
     Basic flow:<br>
-    1 - System shows a notification of follow request to the user.<br>
+    1 - The user clicks on the requests button on their profile page<br>
     2 - User opens the notification.<br>
     3 - User accepts or rejects the request.<br>
     4 - System stores the data in the database.<br>
