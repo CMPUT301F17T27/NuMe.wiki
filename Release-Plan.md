@@ -33,6 +33,10 @@ Implementation of Followers
 Sprint 5: Nov 29 - Dec 4 (~1 week)
 Implementations of Maps
 * 14. ViewMap
+* 15. ViewStats
+* 16. CreateAccount
+* 17. FollowEventMap
+* 18. User Login
 * QA
 
 **Part 5 Due**
