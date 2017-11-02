@@ -1,3 +1,13 @@
+Suggestions:
+for UML diagram - 
+Observer pattern
+Double check all classes
+Command Prompts
+Communication between App and Repository
+Addition of Boundary, Control, Entity
+Add commentary on important aspects.
+----------------------------------------------
+----------------------------------------------
 Requirements Specification: Satisfactory 1/3
 * UC 2: 
 * * Did not cover US 01.06.01
