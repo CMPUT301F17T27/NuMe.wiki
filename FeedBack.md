@@ -1,3 +1,15 @@
+1. Addressing Feedback: Excellent 
+2. OOAD: Satisfactory 
+ * Missing Boundary, control, and entity layering in architecture
+ * Missing design to handle online/offline behaviors
+ * Missing Geo information and photos
+ * Not too clear diagrams, please make sure you import to a png/jpg file not a screen shoot.
+3. Unit Testing: Excellent 
+4. Tool Practices: Excellent   
+
+Total 2/4
+----------------------------------------------
+----------------------------------------------
 Suggestions:
 * for UML diagram - 
 * Observer pattern
