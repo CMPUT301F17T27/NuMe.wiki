@@ -1,8 +1,8 @@
 Todo: 
-*Save images as bit maps on elasticSearch
-*Error handling when submitting bad or null data in habit.
-*Saving bug for editHabit (save editHabit, Exit App)
-*Location is not being stored 
+ *Save images as bit maps on elasticSearch
+ *Error handling when submitting bad or null data in habit.
+ *Saving bug for editHabit (save editHabit, Exit App)
+ *Location is not being stored 
 ----------------------------------------------
 ----------------------------------------------
 1. Addressing Feedback: Excellent 
