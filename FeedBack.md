@@ -1,4 +1,4 @@
-TODO: 
+Todo: 
 *Save images as bit maps on elasticSearch
 *Error handling when submitting bad or null data in habit.
 *Saving bug for editHabit (save editHabit, Exit App)
