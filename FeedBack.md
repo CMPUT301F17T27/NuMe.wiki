@@ -1,6 +1,5 @@
 Todo: 
 * Save images as bit maps on elasticSearch
-* As a participant, I want to see what habits I need to do today.
 * As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 * When user hits back instead of arrow needs to save.
 * As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
